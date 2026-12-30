@@ -1,5 +1,5 @@
 /* ==========================================================================
-   BERRY FOLIO — INTERACTIVE BEHAVIORS
+   DIGITAL PORTFOLIO — TƯƠNG TÁC GIAO DIỆN
    Mobile Menu, Dropdown, Project Filter, Mood Cycler, Prompt Tabs,
    NV5 Slide Carousel, Image Lightbox (× / Esc / Arrows), Back-to-Top
    ========================================================================== */
@@ -261,4 +261,129 @@
       if (navToggle) navToggle.setAttribute('aria-expanded', 'false');
     }
   });
+
+  /* 9. Tết Peach Blossom Petals & Floating Tiny Blossoms (inspired by mau_anh_hoa_dao.jpg) */
+  const prefersReduced =
+    window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!prefersReduced && document.body) {
+    const layer = document.createElement('div');
+    layer.className = 'tet-petals-layer';
+    layer.setAttribute('aria-hidden', 'true');
+
+    const isHome = Boolean(document.querySelector('.intro-window'));
+    const count = isHome
+      ? (window.innerWidth >= 640 ? 24 : 14)
+      : (window.innerWidth >= 640 ? 12 : 6);
+    const midColors = ['#ffb6cd', '#ffa3c0', '#f790b1', '#ffc9da'];
+    const tipColors = ['#fff4f8', '#ffebf2', '#ffe0ea', '#fff7fa'];
+    const baseColors = ['#e86891', '#df5a85', '#f07aa0', '#ec739a'];
+    const slotWidth = 94 / count;
+
+    for (let i = 0; i < count; i++) {
+      const petal = document.createElement('span');
+      petal.className = 'tet-petal';
+
+      const roll = Math.random();
+      const variant = roll < 0.55 ? 'A' : (roll < 0.85 ? 'B' : 'C');
+
+      const x = (2 + i * slotWidth + Math.random() * slotWidth * 0.78).toFixed(2);
+      const size = variant === 'C'
+        ? (16 + Math.random() * 6).toFixed(1)
+        : (11 + Math.random() * 9).toFixed(1);
+      const op = (0.48 + Math.random() * 0.34).toFixed(2);
+      const fallDur = (11 + Math.random() * 8).toFixed(2);
+      const delay = -(1 + Math.random() * 18).toFixed(2);
+      const drift = (-55 + Math.random() * 115).toFixed(1);
+      const sway = (14 + Math.random() * 18).toFixed(1);
+      const swayDur = (3.6 + Math.random() * 2.8).toFixed(2);
+      const swayDelay = -(Math.random() * 4).toFixed(2);
+      const r0 = (-38 + Math.random() * 24).toFixed(1);
+      const r1 = (18 + Math.random() * 32).toFixed(1);
+
+      const mid = midColors[i % midColors.length];
+      const tip = tipColors[i % tipColors.length];
+      const base = baseColors[i % baseColors.length];
+      const gradId = 'tetPetalGrad' + i;
+
+      petal.style.setProperty('--x', x + '%');
+      petal.style.setProperty('--size', size + 'px');
+      if (variant === 'C') {
+        petal.style.height = size + 'px';
+      }
+      petal.style.setProperty('--op', op);
+      petal.style.setProperty('--fall-dur', fallDur + 's');
+      petal.style.setProperty('--delay', delay + 's');
+      petal.style.setProperty('--drift', drift + 'px');
+      petal.style.setProperty('--sway', sway + 'px');
+      petal.style.setProperty('--sway-dur', swayDur + 's');
+      petal.style.setProperty('--sway-delay', swayDelay + 's');
+      petal.style.setProperty('--r0', r0 + 'deg');
+      petal.style.setProperty('--r1', r1 + 'deg');
+
+      const inner = document.createElement('span');
+      inner.className = 'tet-petal-inner';
+
+      if (variant === 'A') {
+        // Cánh hoa đào có khía
+        inner.innerHTML =
+          '<svg viewBox="0 0 24 28" fill="none" xmlns="http://www.w3.org/2000/svg">' +
+            '<defs>' +
+              '<radialGradient id="' + gradId + '" cx="50%" cy="88%" r="90%">' +
+                '<stop offset="0%" stop-color="' + base + '"/>' +
+                '<stop offset="48%" stop-color="' + mid + '"/>' +
+                '<stop offset="100%" stop-color="' + tip + '"/>' +
+              '</radialGradient>' +
+            '</defs>' +
+            '<path d="M12 26 C6 22 2 14 4.2 6.8 C5.8 2 9.8 1.5 12 4.8 C14.2 1.5 18.2 2 19.8 6.8 C22 14 18 22 12 26 Z" fill="url(#' + gradId + ')"/>' +
+            '<path d="M12 23.5 L12 8.5" stroke="rgba(255,255,255,0.48)" stroke-width="0.75" stroke-linecap="round"/>' +
+          '</svg>';
+      } else if (variant === 'B') {
+        // Soft curved side-drifting petal catching light
+        inner.innerHTML =
+          '<svg viewBox="0 0 26 24" fill="none" xmlns="http://www.w3.org/2000/svg">' +
+            '<defs>' +
+              '<linearGradient id="' + gradId + '" x1="2" y1="20" x2="24" y2="4" gradientUnits="userSpaceOnUse">' +
+                '<stop offset="0%" stop-color="' + base + '"/>' +
+                '<stop offset="52%" stop-color="' + mid + '"/>' +
+                '<stop offset="100%" stop-color="' + tip + '"/>' +
+              '</linearGradient>' +
+            '</defs>' +
+            '<path d="M3 19 C2 10 9 3 18.5 3.5 C23 3.8 25 6.8 22.8 10 C20 14 13.5 19.5 6 20.5 C4.2 20.7 3.2 20.1 3 19 Z" fill="url(#' + gradId + ')"/>' +
+            '<path d="M6.5 17.5 C12 14.5 17 10.5 20.5 6.5" stroke="rgba(255,255,255,0.45)" stroke-width="0.7" stroke-linecap="round"/>' +
+          '</svg>';
+      } else {
+        // Miniature 5-petal floating peach blossom
+        const pId = gradId + 'p';
+        inner.innerHTML =
+          '<svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">' +
+            '<defs>' +
+              '<radialGradient id="' + gradId + '" cx="50%" cy="85%" r="88%">' +
+                '<stop offset="0%" stop-color="' + base + '"/>' +
+                '<stop offset="55%" stop-color="' + mid + '"/>' +
+                '<stop offset="100%" stop-color="' + tip + '"/>' +
+              '</radialGradient>' +
+              '<path id="' + pId + '" d="M0 0 C-3.2 -2.4 -5.8 -7.2 -4.2 -11.2 C-3.3 -13.4 -1.2 -13.6 0 -11.8 C1.2 -13.6 3.3 -13.4 4.2 -11.2 C5.8 -7.2 3.2 -2.4 0 0 Z"/>' +
+            '</defs>' +
+            '<g transform="translate(16,16)">' +
+              '<use href="#' + pId + '" fill="url(#' + gradId + ')" transform="rotate(0)"/>' +
+              '<use href="#' + pId + '" fill="url(#' + gradId + ')" transform="rotate(72)"/>' +
+              '<use href="#' + pId + '" fill="url(#' + gradId + ')" transform="rotate(144)"/>' +
+              '<use href="#' + pId + '" fill="url(#' + gradId + ')" transform="rotate(216)"/>' +
+              '<use href="#' + pId + '" fill="url(#' + gradId + ')" transform="rotate(288)"/>' +
+              '<circle r="3.2" fill="#c42e5c"/>' +
+              '<circle cx="0" cy="-4.2" r="0.85" fill="#ffd873"/>' +
+              '<circle cx="4" cy="-1.2" r="0.85" fill="#ffd873"/>' +
+              '<circle cx="2.4" cy="3.5" r="0.85" fill="#ffd873"/>' +
+              '<circle cx="-2.6" cy="3.4" r="0.85" fill="#ffd873"/>' +
+              '<circle cx="-4" cy="-1.3" r="0.85" fill="#ffd873"/>' +
+            '</g>' +
+          '</svg>';
+      }
+
+      petal.appendChild(inner);
+      layer.appendChild(petal);
+    }
+
+    document.body.appendChild(layer);
+  }
 })();
