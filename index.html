@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bùi Minh Phương — Digital Portfolio · Nhập môn Công nghệ số &amp; Ứng dụng AI</title>
+  <meta name="description" content="Digital Portfolio của Bùi Minh Phương (MSSV: 26052213) — Sinh viên Tài chính – Ngân hàng, UEB – ĐHQGHN. Tổng hợp 6 dự án thực hành Công nghệ số &amp; Ứng dụng AI." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=DM+Serif+Display:ital@1&family=Lora:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- STICKY NAVBAR -->
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark">MP</span>
+        <span>Bùi Minh Phương</span>
+        <span class="brand-sub">UEB · 2026</span>
+      </a>
+
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-menu">
+          <li><a class="nav-link active" href="index.html">Trang chủ</a></li>
+          <li><a class="nav-link" href="#ve-minh">Về mình</a></li>
+          <li class="nav-dropdown">
+            <button type="button" class="nav-link dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+              Dự án <span class="dropdown-caret" aria-hidden="true">▾</span>
+            </button>
+            <div class="dropdown-panel" role="menu">
+              <a class="dropdown-item" href="#du-an" role="menuitem"><span class="di-num">✦</span><span>Tất cả 6 Dự án học tập</span></a>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="nv1.html" role="menuitem"><span class="di-num">01</span><span>Quản lý tệp &amp; dữ liệu số</span></a>
+              <a class="dropdown-item" href="nv2.html" role="menuitem"><span class="di-num">02</span><span>Tìm kiếm &amp; đánh giá học thuật</span></a>
+              <a class="dropdown-item" href="nv3.html" role="menuitem"><span class="di-num">03</span><span>Viết Prompt hiệu quả</span></a>
+              <a class="dropdown-item" href="nv4.html" role="menuitem"><span class="di-num">04</span><span>Hợp tác trực tuyến &amp; Zapier</span></a>
+              <a class="dropdown-item" href="nv5.html" role="menuitem"><span class="di-num">05</span><span>Sáng tạo nội dung với AI</span></a>
+              <a class="dropdown-item" href="nv6.html" role="menuitem"><span class="di-num">06</span><span>Sử dụng AI có trách nhiệm</span></a>
+            </div>
+          </li>
+          <li><a class="nav-link" href="tongket.html">Tổng kết</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Mở menu điều hướng">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul class="mobile-links">
+        <li><a class="active" href="index.html">Trang chủ</a></li>
+        <li><a href="#ve-minh">Về mình</a></li>
+        <li>
+          <a href="#du-an">Dự án học tập (NV1 – NV6)</a>
+          <div class="mobile-sub">
+            <a href="nv1.html">NV1 · Quản lý tệp &amp; dữ liệu số</a>
+            <a href="nv2.html">NV2 · Tìm kiếm &amp; đánh giá học thuật</a>
+            <a href="nv3.html">NV3 · Viết Prompt hiệu quả</a>
+            <a href="nv4.html">NV4 · Hợp tác trực tuyến &amp; Zapier</a>
+            <a href="nv5.html">NV5 · Sáng tạo nội dung với AI</a>
+            <a href="nv6.html">NV6 · Sử dụng AI có trách nhiệm</a>
+          </div>
+        </li>
+        <li><a href="tongket.html">Tổng kết &amp; Tự đánh giá</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO BANNER -->
+    <section class="hero-shell">
+      <div class="container">
+        <div class="studio-hero">
+          <div class="win-bar">
+            <div class="win-dots"><span class="wd wd1"></span><span class="wd wd2"></span><span class="wd wd3"></span></div>
+            <div class="win-addr">✿ minhphuong.ueb / digital-portfolio-2026</div>
+            <div class="win-status">Đang chạy deadline cùng AI</div>
+          </div>
+
+          <div class="hero-body">
+            <div>
+              <div class="hero-tag">🎀 TÀI CHÍNH – NGÂN HÀNG · UEB – ĐHQGHN</div>
+              <div class="intro-small">Xin chào, mình là</div>
+              <h1 class="hero-name"><span class="hi-underline">Bùi Minh Phương</span></h1>
+              <p class="hero-sub">Digital Portfolio · Nhập môn Công nghệ số &amp; Ứng dụng Trí tuệ nhân tạo — Kết hợp tư duy Tài chính định lượng với sức mạnh Công nghệ số &amp; AI có trách nhiệm.</p>
+
+              <div class="chat-row">
+                <div class="mini-beaver" aria-hidden="true">🎀</div>
+                <div class="chat-bubble">“Vật lộn với con số &amp; xác suất thống kê, nhưng có AI hỗ trợ học tập và làm slide cho nhàn hơn~”</div>
+              </div>
+
+              <div class="btn-row">
+                <a class="btn btn-primary" href="#du-an">Khám phá 6 Dự án ✦</a>
+                <a class="btn btn-secondary" href="#ve-minh">Về mình ♥</a>
+              </div>
+
+              <div class="chip-row">
+                <span class="h-chip">📊 Xác suất &amp; Tài chính</span>
+                <span class="h-chip">🤖 Multi-AI Workflow</span>
+                <span class="h-chip">⚡ Zapier ON</span>
+                <span class="h-chip">🎤 Talkshow Lover</span>
+              </div>
+            </div>
+
+            <div class="bento-col">
+              <div class="loopy-bento-main">
+                <span class="mode-pill">🍓 Berry Folio · 2026</span>
+                <img src="assets/images/hero-mascot.png" alt="Minh họa góc học tập Berry Folio của Bùi Minh Phương" />
+              </div>
+              <div class="loopy-bento-sub">
+                <div class="b-mini c1"><strong>📊 Tài chính – NH</strong><span>Xác suất &amp; Định lượng</span></div>
+                <div class="b-mini c2"><strong>🤖 AI Thực chiến</strong><span>Slide &amp; Talkshow Lover</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 KPI CARDS -->
+        <div class="kpi-row">
+          <div class="kpi"><div class="kpi-num">06</div><div class="kpi-label">Dự án học thuật chuẩn Rubric</div></div>
+          <div class="kpi"><div class="kpi-num">12+</div><div class="kpi-label">Công cụ số &amp; nền tảng AI</div></div>
+          <div class="kpi"><div class="kpi-num">12</div><div class="kpi-label">Nguồn Q1 &amp; quốc tế (CRAAP)</div></div>
+          <div class="kpi"><div class="kpi-num">ON</div><div class="kpi-label">Luồng Zapier kiểm thử SENT</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / VỀ MÌNH (#ve-minh) -->
+    <section class="section-block" id="ve-minh">
+      <div class="container">
+        <div class="bio">
+          <div class="tape l" aria-hidden="true"></div>
+          <div class="tape r" aria-hidden="true"></div>
+
+          <div class="portrait-col">
+            <div class="mini-polaroid">
+              <div class="mini-ear l" aria-hidden="true"></div>
+              <div class="mini-ear r" aria-hidden="true"></div>
+              <div class="portrait-frame">
+                <img src="assets/images/avatar.jpg" alt="Ảnh đại diện Bùi Minh Phương — MSSV 26052213" />
+              </div>
+              <div class="pol-cap">Minh Phương · 19 tuổi ♥</div>
+            </div>
+            <button type="button" class="mood-btn" id="moodBtn">🔢 Đang vật lộn Xác suất</button>
+          </div>
+
+          <div>
+            <span class="sec-eyebrow">01 / VỀ MÌNH</span>
+            <h2 class="sec-title">Góc chạy deadline của Minh Phương</h2>
+            <blockquote class="speech-bio">
+              “Xin chào, mình là Minh Phương (19 tuổi) – một chiếc sinh viên Tài chính - Ngân hàng tại UEB đang ngày ngày 'vật lộn' với những con số và xác suất thống kê. Sở thích của mình là khám phá các công cụ AI mới toanh để làm slide, chạy deadline cho nhàn hơn, thi thoảng đi nghe talkshow để lấy động lực học hành.”
+            </blockquote>
+            <div class="vibe-grid">
+              <div class="vibe">📊 Con số &amp; Xác suất thống kê</div>
+              <div class="vibe">🤖 Khám phá công cụ AI mới toanh</div>
+              <div class="vibe">🎨 Làm slide &amp; chạy deadline cho nhàn</div>
+              <div class="vibe">🎤 Đi nghe talkshow lấy động lực</div>
+            </div>
+            <dl class="bio-dl">
+              <dt>Họ và tên</dt><dd><strong>Bùi Minh Phương</strong></dd>
+              <dt>MSSV</dt><dd class="mono">26052213</dd>
+              <dt>Ngành học</dt><dd>Tài chính – Ngân hàng · Trường Đại học Kinh tế – ĐHQGHN (UEB)</dd>
+              <dt>Học phần</dt><dd>Nhập môn Công nghệ số &amp; Ứng dụng Trí tuệ nhân tạo</dd>
+              <dt>Email liên hệ</dt><dd><a class="mono" href="mailto:mphuongz1303@gmail.com">mphuongz1303@gmail.com</a></dd>
+            </dl>
+          </div>
+        </div>
+
+        <!-- 3 PILLARS: MỤC TIÊU HỌC TẬP / ĐỊNH HƯỚNG / MỤC TIÊU PORTFOLIO -->
+        <div class="about-pillars">
+          <article class="pillar-card">
+            <div class="p-icon" aria-hidden="true">🎯</div>
+            <h3>Mục tiêu học tập</h3>
+            <ul>
+              <li><strong>Làm chủ nền tảng số:</strong> Tổ chức dữ liệu khoa học, khai thác hiệu quả lưu trữ đám mây và công cụ cộng tác nhóm.</li>
+              <li><strong>Học thuật cùng AI:</strong> Thành thạo tìm kiếm nâng cao, Prompt Engineering và Multi-AI Workflow cho kinh tế – tài chính.</li>
+              <li><strong>Liêm chính học thuật:</strong> Kiểm chứng chéo số liệu thực chứng và minh bạch trích dẫn chuẩn APA 7 / UEB.</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <div class="p-icon" aria-hidden="true">🧭</div>
+            <h3>Định hướng phát triển</h3>
+            <p>Là sinh viên ngành <strong>Tài chính – Ngân hàng</strong> trong kỷ nguyên Fintech, mình hướng tới việc xây dựng nền tảng kép: <strong>vững chuyên môn định lượng</strong> (xác suất thống kê, kinh tế lượng, phân tích tài chính) kết hợp <strong>linh hoạt với công nghệ số &amp; AI có đạo đức</strong> để sẵn sàng nghiên cứu khoa học và làm việc chuyên nghiệp.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="p-icon" aria-hidden="true">🗂️</div>
+            <h3>Mục tiêu của Portfolio</h3>
+            <p>Không chỉ là kho lưu trữ bài tập đã nộp, đây là <strong>hồ sơ năng lực số sống động (living portfolio)</strong> ghi lại hành trình chuyển dịch thực tế: từ thao tác File Explorer cơ bản đến bật <code>ON</code> quy trình tự động hóa Zapier, từ câu lệnh chung chung đến phản biện ảo giác AI bằng số liệu quốc tế ILO, UNESCO và Navigos.</p>
+          </article>
+        </div>
+
+        <!-- DIGITAL SKILLS TAGS -->
+        <div class="skills-strip">
+          <h3>✨ Nhóm kỹ năng số &amp; công cụ nổi bật đã thực chiến</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><strong>Quản trị dữ liệu:</strong> Cây thư mục 4 cấp · Chuẩn tên 5 phần · Sao lưu 3-2-1</span>
+            <span class="skill-tag"><strong>Tìm kiếm học thuật:</strong> 7+ Toán tử Boolean · OpenAlex · Semantic Scholar · CRAAP Test</span>
+            <span class="skill-tag"><strong>Prompt Engineering:</strong> Khung R-T-C-S-F · Chain-of-Thought · Phương pháp Feynman</span>
+            <span class="skill-tag"><strong>Hợp tác &amp; No-code:</strong> Trello · Google Docs/Drive · Discord · Zapier (Forms → Gmail)</span>
+            <span class="skill-tag"><strong>Sáng tạo Multi-AI:</strong> Gemini · ChatGPT · DALL-E 3 (MS Designer) · Canva AI</span>
+            <span class="skill-tag"><strong>Đạo đức &amp; Liêm chính AI:</strong> Kiểm chứng chéo · Trích dẫn APA 7 · DoIT / Turnitin ≤25%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / DỰ ÁN HỌC TẬP (#du-an) -->
+    <section class="section-block" id="du-an">
+      <div class="container">
+        <span class="sec-eyebrow">02 / DỰ ÁN HỌC TẬP</span>
+        <h2 class="sec-title">Thực đơn 6 nhiệm vụ thực hành</h2>
+        <p class="sec-lead">Mỗi dự án được trình bày trọn vẹn theo cấu trúc 4 phần Rubric: <strong>(a) Mục tiêu</strong> → <strong>(b) Quy trình &amp; Phân tích sâu</strong> → <strong>(c) Sản phẩm &amp; Minh chứng thật</strong> → <strong>(d) Bài học rút ra</strong>.</p>
+
+        <div class="pickBar" role="group" aria-label="Lọc dự án theo nhóm kỹ năng">
+          <button type="button" class="pick" data-filter="all" aria-pressed="true">Tất cả (6)</button>
+          <button type="button" class="pick" data-filter="base" aria-pressed="false">Nền tảng số</button>
+          <button type="button" class="pick" data-filter="ai" aria-pressed="false">Ứng dụng AI</button>
+          <button type="button" class="pick" data-filter="team" aria-pressed="false">Hợp tác &amp; Đạo đức</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- NV1 -->
+          <article class="project-card" data-cat="base">
+            <div class="pc-thumb">
+              <span class="pc-num">01</span>
+              <img src="assets/images/nv1/nv1_02.png" alt="Minh chứng Nhiệm vụ 1 — Quản lý tệp tin trên File Explorer" loading="lazy" />
+            </div>
+            <div class="pc-body">
+              <h3>Nhiệm vụ 1: Quản lý tệp tin &amp; dữ liệu số</h3>
+              <p>10 thao tác File Explorer, cây thư mục 4 cấp cho sinh viên UEB, quy tắc đặt tên 5 thành phần và chiến lược sao lưu 3-2-1.</p>
+              <div class="tags">
+                <span class="tag">File Explorer</span>
+                <span class="tag">Sao lưu 3-2-1</span>
+                <span class="tag">13 ảnh thật</span>
+              </div>
+              <a class="pc-link" href="nv1.html">Xem chi tiết →</a>
+            </div>
+          </article>
+
+          <!-- NV2 -->
+          <article class="project-card" data-cat="base">
+            <div class="pc-thumb">
+              <span class="pc-num">02</span>
+              <img src="assets/images/nv2/nv2_01_openalex_boolean_16x10.png" alt="Minh chứng Nhiệm vụ 2 — Tìm kiếm Boolean trên OpenAlex" loading="lazy" />
+            </div>
+            <div class="pc-body">
+              <h3>Nhiệm vụ 2: Tìm kiếm &amp; đánh giá học thuật</h3>
+              <p>Nghiên cứu Robo-advisors &amp; Behavioral Biases với 6 chuỗi truy vấn dùng 7+ toán tử nâng cao và kiểm định CRAAP Test 12 nguồn Q1/quốc tế.</p>
+              <div class="tags">
+                <span class="tag">OpenAlex</span>
+                <span class="tag">7+ Toán tử</span>
+                <span class="tag">CRAAP 12 nguồn</span>
+              </div>
+              <a class="pc-link" href="nv2.html">Xem chi tiết →</a>
+            </div>
+          </article>
+
+          <!-- NV3 -->
+          <article class="project-card" data-cat="ai">
+            <div class="pc-thumb">
+              <span class="pc-num">03</span>
+              <img src="assets/images/nv3/nv3_03_prompt_nang_cao_p1.png" alt="Minh chứng Nhiệm vụ 3 — Prompt nâng cao trên ChatGPT" loading="lazy" />
+            </div>
+            <div class="pc-body">
+              <h3>Nhiệm vụ 3: Viết Prompt hiệu quả cho học tập</h3>
+              <p>Thực nghiệm 3 tác vụ thang Bloom qua 3 cấp độ Prompt, phân tích sâu cơ chế LLM (Persona, CoT, Constraints) và bộ khung R-T-C-S-F.</p>
+              <div class="tags">
+                <span class="tag">ChatGPT</span>
+                <span class="tag">Cơ chế LLM</span>
+                <span class="tag">Khung R-T-C-S-F</span>
+              </div>
+              <a class="pc-link" href="nv3.html">Xem chi tiết →</a>
+            </div>
+          </article>
+
+          <!-- NV4 -->
+          <article class="project-card" data-cat="team">
+            <div class="pc-thumb">
+              <span class="pc-num">04</span>
+              <img src="assets/images/nv4/nv4_zapier_04_published.jpeg" alt="Minh chứng Nhiệm vụ 4 — Quy trình tự động hóa Zapier Published ON" loading="lazy" />
+            </div>
+            <div class="pc-body">
+              <h3>Nhiệm vụ 4: Hợp tác trực tuyến &amp; Zapier</h3>
+              <p>Điều phối nhóm dự án Video Tiếng Anh qua Trello, Docs, Drive, Discord kết hợp luồng tự động hóa Zapier (Google Forms → Gmail) đã bật ON.</p>
+              <div class="tags">
+                <span class="tag">Trello · Docs · Discord</span>
+                <span class="tag">Zapier ON</span>
+                <span class="tag">15 ảnh thật</span>
+              </div>
+              <a class="pc-link" href="nv4.html">Xem chi tiết →</a>
+            </div>
+          </article>
+
+          <!-- NV5 -->
+          <article class="project-card" data-cat="ai">
+            <div class="pc-thumb">
+              <span class="pc-num">05</span>
+              <img src="assets/images/nv5/nv5_slide_01.png" alt="Minh chứng Nhiệm vụ 5 — Slide bìa quản lý chi tiêu sinh viên" loading="lazy" />
+            </div>
+            <div class="pc-body">
+              <h3>Nhiệm vụ 5: Sáng tạo nội dung đa phương tiện với AI</h3>
+              <p>Case study bộ 6 slide Full-HD “Chi tiêu 3 triệu/tháng (1.5 - 1 - 0.5)” phối hợp Gemini, ChatGPT, DALL-E 3, Canva AI và biên tập HITL.</p>
+              <div class="tags">
+                <span class="tag">Multi-AI</span>
+                <span class="tag">6 Slide FHD</span>
+                <span class="tag">Canva · DALL-E 3</span>
+              </div>
+              <a class="pc-link" href="nv5.html">Xem chi tiết →</a>
+            </div>
+          </article>
+
+          <!-- NV6 -->
+          <article class="project-card" data-cat="team">
+            <div class="pc-thumb">
+              <span class="pc-num">06</span>
+              <img src="assets/images/nv6/nv6_infographic_ai_co_trach_nhiem.jpeg" alt="Minh chứng Nhiệm vụ 6 — Infographic Sử dụng AI có trách nhiệm" loading="lazy" />
+            </div>
+            <div class="pc-body">
+              <h3>Nhiệm vụ 6: Sử dụng AI có trách nhiệm</h3>
+              <p>Bác bỏ ảo giác “40%” bằng số liệu ILO (4/2026), thiết lập 3 vùng ranh giới, 6 nguyên tắc cá nhân, chuẩn APA 7 và Infographic đạo đức AI.</p>
+              <div class="tags">
+                <span class="tag">ILO / UNESCO</span>
+                <span class="tag">APA 7</span>
+                <span class="tag">Infographic</span>
+              </div>
+              <a class="pc-link" href="nv6.html">Xem chi tiết →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / TỦ MINH CHỨNG NHANH (LIGHTBOX GALLERY) -->
+    <section class="section-block">
+      <div class="container">
+        <span class="sec-eyebrow">03 / TƯ LIỆU NỔI BẬT</span>
+        <h2 class="sec-title">Tủ minh chứng tiêu biểu</h2>
+        <p class="sec-lead">Bấm trực tiếp vào bất kỳ ảnh nào để phóng to rõ nét (hỗ trợ mũi tên chuyển ảnh và phím <code>Esc</code> để đóng).</p>
+
+        <div class="gallery">
+          <figure class="polaroid">
+            <div class="pol-img-wrap" data-lightbox="home-showcase" data-src="assets/images/nv1/nv1_02.png" data-caption="NV1 · Tạo thư mục chuẩn hóa ThucHanh_BuiMinhPhuong trong Windows File Explorer">
+              <img src="assets/images/nv1/nv1_02.png" alt="NV1 — File Explorer UEB" loading="lazy" />
+            </div>
+            <figcaption class="pol-meta"><span>01 · File Explorer UEB</span><a href="nv1.html">Mở NV1 ↗</a></figcaption>
+          </figure>
+
+          <figure class="polaroid">
+            <div class="pol-img-wrap" data-lightbox="home-showcase" data-src="assets/images/nv2/nv2_01_openalex_boolean_16x10.png" data-caption="NV2 · Truy vấn Boolean trên OpenAlex khoanh gọn 1.107 công trình học thuật">
+              <img src="assets/images/nv2/nv2_01_openalex_boolean_16x10.png" alt="NV2 — OpenAlex Boolean" loading="lazy" />
+            </div>
+            <figcaption class="pol-meta"><span>02 · OpenAlex Boolean</span><a href="nv2.html">Mở NV2 ↗</a></figcaption>
+          </figure>
+
+          <figure class="polaroid">
+            <div class="pol-img-wrap" data-lightbox="home-showcase" data-src="assets/images/nv3/nv3_03_prompt_nang_cao_p1.png" data-caption="NV3 · Phản hồi ChatGPT cho Prompt Nâng cao (5 phần Academic Executive Summary)">
+              <img src="assets/images/nv3/nv3_03_prompt_nang_cao_p1.png" alt="NV3 — Prompt V3 ChatGPT" loading="lazy" />
+            </div>
+            <figcaption class="pol-meta"><span>03 · Prompt V3 ChatGPT</span><a href="nv3.html">Mở NV3 ↗</a></figcaption>
+          </figure>
+
+          <figure class="polaroid">
+            <div class="pol-img-wrap" data-lightbox="home-showcase" data-src="assets/images/nv4/nv4_zapier_04_published.jpeg" data-caption="NV4 · Quy trình tự động hóa Zapier Chao mung thanh vien moi – CLB ở trạng thái Published / ON">
+              <img src="assets/images/nv4/nv4_zapier_04_published.jpeg" alt="NV4 — Zapier Published ON" loading="lazy" />
+            </div>
+            <figcaption class="pol-meta"><span>04 · Zapier Published ON</span><a href="nv4.html">Mở NV4 ↗</a></figcaption>
+          </figure>
+
+          <figure class="polaroid">
+            <div class="pol-img-wrap" data-lightbox="home-showcase" data-src="assets/images/nv5/nv5_slide_02.png" data-caption="NV5 · Slide 2: Công thức quản lý chi tiêu 1.5 - 1 - 0.5 kèm biểu đồ tròn tỷ lệ">
+              <img src="assets/images/nv5/nv5_slide_02.png" alt="NV5 — Slide công thức 1.5 - 1 - 0.5" loading="lazy" />
+            </div>
+            <figcaption class="pol-meta"><span>05 · 6 Slide Chi tiêu</span><a href="nv5.html">Mở NV5 ↗</a></figcaption>
+          </figure>
+
+          <figure class="polaroid">
+            <div class="pol-img-wrap" data-lightbox="home-showcase" data-src="assets/images/nv6/nv6_infographic_ai_co_trach_nhiem.jpeg" data-caption="NV6 · Infographic Sử dụng AI có trách nhiệm trong học thuật (1322×1868)">
+              <img src="assets/images/nv6/nv6_infographic_ai_co_trach_nhiem.jpeg" alt="NV6 — Infographic AI có trách nhiệm" loading="lazy" />
+            </div>
+            <figcaption class="pol-meta"><span>06 · Infographic AI Ethics</span><a href="nv6.html">Mở NV6 ↗</a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / DẪN TỚI TỔNG KẾT -->
+    <section class="section-block">
+      <div class="container">
+        <div class="cta-summary">
+          <div>
+            <span class="sec-eyebrow">04 / TỔNG KẾT &amp; TỰ ĐÁNH GIÁ</span>
+            <h2>Nhìn lại hành trình trưởng thành qua 6 nhiệm vụ</h2>
+            <p>Từ quản trị tệp cơ bản, tìm kiếm Q1/FT50, kỹ nghệ Prompt R-T-C-S-F, tự động hóa Zapier, sáng tạo 6 slide Multi-AI đến bản lĩnh phản biện ảo giác dữ liệu — khám phá bảng tiến trình năng lực số, 3 bài học tâm đắc nhất và lộ trình ứng dụng cho ngành Tài chính – Ngân hàng.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-cream" href="tongket.html">Đọc bài Tổng kết &amp; Tự đánh giá →</a>
+            <a class="btn btn-outline-light" href="assets/docs/digital_portfolio_bui_minh_phuong_26052213.pdf" target="_blank" rel="noopener">Mở bản PDF lưu trữ hồ sơ ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>✦ Bùi Minh Phương · Digital Portfolio</h3>
+          <p>MSSV: <span class="mono">26052213</span> · Ngành Tài chính – Ngân hàng · Trường Đại học Kinh tế – ĐHQGHN (UEB)</p>
+          <p>Email liên hệ: <a class="mono" href="mailto:mphuongz1303@gmail.com">mphuongz1303@gmail.com</a></p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Trang chủ</a>
+          <a href="#ve-minh">Về mình</a>
+          <a href="#du-an">6 Dự án</a>
+          <a href="tongket.html">Tổng kết</a>
+        </div>
+      </div>
+
+      <div class="ai-disclosure">
+        <strong>Khai báo minh bạch sử dụng AI:</strong> Toàn bộ nội dung học thuật, số liệu thực chứng, ảnh chụp minh chứng thực tế và cảm nhận phản chiếu trong Portfolio này đều do sinh viên <strong>Bùi Minh Phương</strong> trực tiếp thực hiện, kiểm chứng và chịu trách nhiệm 100%. Công cụ AI hỗ trợ lập trình giao diện được sử dụng minh bạch ở khâu thiết kế bố cục HTML/CSS/JS tĩnh và tối ưu hiển thị đa thiết bị cho website này.
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Bùi Minh Phương · Học phần Nhập môn Công nghệ số &amp; Ứng dụng Trí tuệ nhân tạo</span>
+        <button type="button" class="btn btn-secondary btn-sm" data-scroll-top>Lên đầu trang ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

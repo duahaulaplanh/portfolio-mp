@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nhiệm vụ 4: Hợp tác trực tuyến &amp; Tự động hóa Zapier — Bùi Minh Phương</title>
+  <meta name="description" content="Nhiệm vụ 4 (Mục 4.4): Dự án nhóm Video Tiếng Anh trên Trello, Google Docs, Google Drive, Discord và quy trình tự động hóa Zapier (Google Forms → Gmail) đã bật ON." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=DM+Serif+Display:ital@1&family=Lora:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark">MP</span>
+        <span>Bùi Minh Phương</span>
+        <span class="brand-sub">UEB · 2026</span>
+      </a>
+
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-menu">
+          <li><a class="nav-link" href="index.html">Trang chủ</a></li>
+          <li><a class="nav-link" href="index.html#ve-minh">Về mình</a></li>
+          <li class="nav-dropdown">
+            <button type="button" class="nav-link dropdown-trigger active" aria-expanded="false" aria-haspopup="true">
+              Dự án <span class="dropdown-caret" aria-hidden="true">▾</span>
+            </button>
+            <div class="dropdown-panel" role="menu">
+              <a class="dropdown-item" href="index.html#du-an" role="menuitem"><span class="di-num">✦</span><span>Tất cả 6 Dự án học tập</span></a>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="nv1.html" role="menuitem"><span class="di-num">01</span><span>Quản lý tệp &amp; dữ liệu số</span></a>
+              <a class="dropdown-item" href="nv2.html" role="menuitem"><span class="di-num">02</span><span>Tìm kiếm &amp; đánh giá học thuật</span></a>
+              <a class="dropdown-item" href="nv3.html" role="menuitem"><span class="di-num">03</span><span>Viết Prompt hiệu quả</span></a>
+              <a class="dropdown-item active" href="nv4.html" role="menuitem"><span class="di-num">04</span><span>Hợp tác trực tuyến &amp; Zapier</span></a>
+              <a class="dropdown-item" href="nv5.html" role="menuitem"><span class="di-num">05</span><span>Sáng tạo nội dung với AI</span></a>
+              <a class="dropdown-item" href="nv6.html" role="menuitem"><span class="di-num">06</span><span>Sử dụng AI có trách nhiệm</span></a>
+            </div>
+          </li>
+          <li><a class="nav-link" href="tongket.html">Tổng kết</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Mở menu điều hướng">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul class="mobile-links">
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="index.html#ve-minh">Về mình</a></li>
+        <li>
+          <a href="index.html#du-an">Dự án học tập (NV1 – NV6)</a>
+          <div class="mobile-sub">
+            <a href="nv1.html">NV1 · Quản lý tệp &amp; dữ liệu số</a>
+            <a href="nv2.html">NV2 · Tìm kiếm &amp; đánh giá học thuật</a>
+            <a href="nv3.html">NV3 · Viết Prompt hiệu quả</a>
+            <a class="active" href="nv4.html">NV4 · Hợp tác trực tuyến &amp; Zapier</a>
+            <a href="nv5.html">NV5 · Sáng tạo nội dung với AI</a>
+            <a href="nv6.html">NV6 · Sử dụng AI có trách nhiệm</a>
+          </div>
+        </li>
+        <li><a href="tongket.html">Tổng kết &amp; Tự đánh giá</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Đường dẫn trang">
+        <a href="index.html">Trang chủ</a>
+        <span class="sep">/</span>
+        <a href="index.html#du-an">Dự án</a>
+        <span class="sep">/</span>
+        <span>Nhiệm vụ 4: Hợp tác trực tuyến &amp; Tự động hóa Zapier</span>
+      </nav>
+
+      <section class="page-hero">
+        <span class="sec-eyebrow">NHIỆM VỤ 04 · BÀI 4 – MỤC 4.4</span>
+        <h1>Hợp tác trực tuyến &amp; Tự động hóa Zapier</h1>
+        <p>Điều phối đồng bộ hệ sinh thái 4 công cụ nhóm (Trello, Google Docs, Google Drive, Discord) cho dự án Video Tiếng Anh, kết hợp điểm nhấn nâng cao: quy trình tự động hóa No-code trên <strong>Zapier</strong> (<code>Google Forms → Gmail</code>) đã kiểm thử thành công và bật <strong>ON</strong>.</p>
+        <div class="page-hero-bar">
+          <div class="tags" style="margin-bottom:0;">
+            <span class="tag">Trello · Docs · Drive · Discord</span>
+            <span class="tag">3 SOP nhóm</span>
+            <span class="tag">Zapier Published ON</span>
+            <span class="tag">15 ảnh minh chứng</span>
+          </div>
+          <a class="btn btn-primary btn-sm" href="assets/docs/nv4_quy_trinh_tu_dong_zapier.pdf" target="_blank" rel="noopener">Mở báo cáo Zapier (.pdf) ↗</a>
+        </div>
+      </section>
+
+      <!-- (a) MỤC TIÊU -->
+      <section class="panel">
+        <div class="panel-head">
+          <span class="part-badge">(a)</span>
+          <h2>Mục tiêu bài tập</h2>
+        </div>
+        <ul class="rich-list">
+          <li><strong>Cộng tác dự án nhóm từ xa:</strong> Vận hành đồng bộ 4 công cụ trực tuyến (<strong>Trello, Google Docs, Google Drive, Discord</strong>) để hoàn thành video thuyết trình tiếng Anh dài 3–4 phút chủ đề <em>“Green Transport Solutions for University Students”</em> (13/11/2026 – 20/11/2026) giữa 3 thành viên lệch lịch học (Bùi Minh Phương, Minh Nguyễn, Mạnh Đỗ).</li>
+          <li><strong>Mục tiêu nâng cao (No-code Automation):</strong> Thiết kế, kết nối OAuth, kiểm thử thực tế (<code>SENT</code>) và kích hoạt (<code>Published / ON</code>) quy trình tự động gửi thư chào mừng tân thành viên CLB trên <strong>Zapier</strong> (<code>Google Forms → Gmail</code>).</li>
+        </ul>
+      </section>
+
+      <!-- (b) QUY TRÌNH & ZAPIER -->
+      <section class="panel">
+        <div class="panel-head">
+          <span class="part-badge">(b)</span>
+          <h2>Hệ sinh thái 4 công cụ, 3 SOP nút thắt &amp; Quy trình Zapier</h2>
+        </div>
+
+        <h3>1. Hệ sinh thái 4 công cụ hợp tác — Dự án Video Tiếng Anh (Giao thông xanh)</h3>
+        <p><strong>Vai trò của Minh Phương:</strong> Tìm số liệu thực tế &amp; viết lời thoại tiếng Anh <strong>Part 2</strong> (thực trạng kẹt xe, khói bụi &amp; lợi ích xe buýt điện VinBus, Metro Cát Linh – Hà Đông); thu thập, phân loại, chuẩn hóa tên ảnh tải lên Drive cho Mạnh Đỗ dựng video và đọc góp ý Part 1 &amp; Part 3.</p>
+
+        <div class="tools">
+          <div class="tool" style="--c:#b82046;">
+            <span class="role">Kanban &amp; Hub</span>
+            <h4>Trello</h4>
+            <p>3 cột Cần làm / Đang làm / Đã xong; gắn thẻ PM, checklist, deadline &amp; ghim thẳng link Docs/Drive.</p>
+          </div>
+          <div class="tool" style="--c:#c44968;">
+            <span class="role">Đồng soạn thảo</span>
+            <h4>Google Docs</h4>
+            <p>1 bản kịch bản nguồn duy nhất; góp ý bằng <em>Comment</em> bên lề &amp; kiểm tra <em>Version History</em> tô màu.</p>
+          </div>
+          <div class="tool" style="--c:#752439;">
+            <span class="role">Lưu trữ &amp; Quyền</span>
+            <h4>Google Drive</h4>
+            <p>Phân quyền <em>Người chỉnh sửa</em> cho 3 bạn; tách VinBus/Metro; tên ảnh chuẩn <code>01_Xe_buyt_dien_VinBus_PhuongMinh.jpg</code>.</p>
+          </div>
+          <div class="tool" style="--c:#ae1437;">
+            <span class="role">Điều phối nhanh</span>
+            <h4>Discord</h4>
+            <p>Gửi link khởi tạo, báo tiến độ nháp Part 2, nhắc thời lượng 3–4 phút &amp; kéo thẻ Trello kịp thời.</p>
+          </div>
+        </div>
+
+        <h3>2. Phân tích 3 nút thắt thực tế &amp; Quy trình chuẩn hóa (SOP)</h3>
+        <div class="fixes">
+          <div class="fix">
+            <strong>⚠️ Nút thắt 1: Quên kéo thẻ &amp; tên ảnh rối</strong>
+            <div class="sol">✅ <strong>SOP:</strong> Chuẩn hóa <code>[STT]_[NoiDung]_[NguoiTai].jpg</code>; quy ước kéo thẻ Trello <em>trước</em>, nhắn báo Discord <em>sau</em>.</div>
+          </div>
+          <div class="fix">
+            <strong>⚠️ Nút thắt 2: Đè chữ trên Google Docs</strong>
+            <div class="sol">✅ <strong>SOP:</strong> Chia rõ ranh giới Part 1 / 2 / 3 theo người phụ trách; mọi góp ý chỉnh sửa chỉ dùng <em>Comment</em> bên lề.</div>
+          </div>
+          <div class="fix">
+            <strong>⚠️ Nút thắt 3: Lạc đường dẫn trên Discord</strong>
+            <div class="sol">✅ <strong>SOP:</strong> Biến Trello thành Hub trung tâm — dán sẵn link Docs và thư mục Drive ngay trong từng thẻ việc.</div>
+          </div>
+        </div>
+
+        <h3>3. Mở rộng nâng cao — Tự động hóa quy trình CLB trên Zapier</h3>
+        <div class="zap-box">
+          <div class="zap-head">
+            <h3>⚡ Kiến trúc luồng Trigger → Action (No-code Automation)</h3>
+            <span class="status-on">● PUBLISHED / ON · SENT</span>
+          </div>
+          <div class="flow">
+            <div class="node">
+              <div class="step">01. Trigger · Nguồn</div>
+              <h4>Google Forms</h4>
+              <p>Biểu mẫu <strong>“Test báo cáo”</strong><br />Event: <code>New Form Response</code><br />Đọc: Họ tên, MSV, Email, CLB</p>
+            </div>
+            <div class="flow-arrow" aria-hidden="true">➜</div>
+            <div class="node zap">
+              <div class="step">Cầu nối OAuth · Cloud</div>
+              <h4>Zapier Engine</h4>
+              <p>Zap: <strong>Chao mung thanh vien moi – CLB</strong><br />Ánh xạ biến động <code>1. Email</code> &amp; <code>1. Họ và Tên</code> theo thời gian thực.</p>
+            </div>
+            <div class="flow-arrow" aria-hidden="true">➜</div>
+            <div class="node">
+              <div class="step">02. Action · Đích</div>
+              <h4>Gmail (Send Email)</h4>
+              <p>Tự gửi thư chào mừng cá nhân hóa.<br />Kiểm thử: <code>ID 1a279e61723561c7</code><br />Ngày bật ON: 15/12/2026</p>
+            </div>
+          </div>
+        </div>
+
+        <ul class="rich-list">
+          <li><strong>4 lợi ích cốt lõi:</strong> Tiết kiệm nhân lực Ban Chủ nhiệm mùa tuyển quân; loại bỏ lỗi gõ nhầm email/họ tên; tạo trải nghiệm chuyên nghiệp tức thời; đồng bộ lịch sử đối chiếu trên cả Gmail <code>Sent</code> và <code>Zap History</code>.</li>
+          <li><strong>3 ý tưởng mở rộng (gói miễn phí 2 bước):</strong> (1) <code>Google Forms → Discord</code> báo đơn đăng ký mới vào kênh <code>#ban-nhan-su</code>; (2) <code>Google Calendar → Gmail</code> tự nhắc lịch họp trước 24h; (3) <code>Google Forms → Google Sheets</code> tổng hợp khảo sát sự kiện tự động.</li>
+        </ul>
+      </section>
+
+      <!-- (c) MINH CHỨNG -->
+      <section class="panel">
+        <div class="panel-head">
+          <span class="part-badge">(c)</span>
+          <h2>Minh chứng đa phương tiện (15 ảnh thật)</h2>
+        </div>
+
+        <h3>Nhóm 1 — Dự án nhóm trực tuyến (10 ảnh Trello, Docs, Drive, Discord)</h3>
+        <div class="evidence-grid">
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv4-team" data-src="assets/images/nv4/nv4_01_trello_card.png" data-caption="Nhóm 1 (01/10) · Thẻ việc cá nhân trên Trello kèm checklist, deadline &amp; bình luận tiến độ">
+              <img src="assets/images/nv4/nv4_01_trello_card.png" alt="Thẻ việc Trello" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>01 · Trello Card:</strong> Checklist &amp; bình luận tiến độ cá nhân.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv4-team" data-src="assets/images/nv4/nv4_02_trello_board.png" data-caption="Nhóm 1 (02/10) · Bảng Kanban Trello sau khi kéo 2 thẻ hoàn tất sang cột Đã xong">
+              <img src="assets/images/nv4/nv4_02_trello_board.png" alt="Bảng Kanban Trello" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>02 · Trello Board:</strong> Bảng 3 cột sau khi kéo thẻ sang <em>Đã xong</em>.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv4-team" data-src="assets/images/nv4/nv4_03_docs_version.png" data-caption="Nhóm 1 (03/10) · Nhật ký phiên bản Google Docs tô màu phần đóng góp của từng thành viên">
+              <img src="assets/images/nv4/nv4_03_docs_version.png" alt="Nhật ký phiên bản Google Docs" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>03 · Docs Version History:</strong> Tô màu đóng góp từng thành viên.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv4-team" data-src="assets/images/nv4/nv4_04_docs_comments.png" data-caption="Nhóm 1 (04/10) · Bôi đen câu chữ &amp; góp ý trực tiếp qua tính năng Comment bên lề trên Google Docs">
+              <img src="assets/images/nv4/nv4_04_docs_comments.png" alt="Comment trên Google Docs" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>04 · Docs Comments:</strong> Góp ý bên lề tránh đè chữ kịch bản.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv4-team" data-src="assets/images/nv4/nv4_05_drive_vinbus.png" data-caption="Nhóm 1 (05/10) · Thư mục 2.1_Anh_Xe_buyt_dien với tên ảnh chuẩn hóa STT + Nội dung + Người tải">
+              <img src="assets/images/nv4/nv4_05_drive_vinbus.png" alt="Drive ảnh VinBus" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>05 · Drive VinBus:</strong> Đặt tên file chuẩn có STT &amp; tên người tải.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv4-team" data-src="assets/images/nv4/nv4_06_drive_metro.png" data-caption="Nhóm 1 (06/10) · Thư mục 2.2_Anh_Tuyen_Metro phân loại tách biệt phục vụ dựng video">
+              <img src="assets/images/nv4/nv4_06_drive_metro.png" alt="Drive ảnh tuyến Metro" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>06 · Drive Metro:</strong> Phân tách kho tư liệu tuyến Metro.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv4-team" data-src="assets/images/nv4/nv4_07_drive_share.png" data-caption="Nhóm 1 (07/10) · Phân quyền Người chỉnh sửa (Editor) cho cả 3 thành viên nhóm trên Google Drive">
+              <img src="assets/images/nv4/nv4_07_drive_share.png" alt="Phân quyền Google Drive" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>07 · Drive Sharing:</strong> Cấp quyền <em>Người chỉnh sửa</em> cho nhóm.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv4-team" data-src="assets/images/nv4/nv4_08_discord_links.png" data-caption="Nhóm 1 (08/10) · Gửi đường dẫn khởi tạo Trello &amp; Google Drive trên kênh chat Discord">
+              <img src="assets/images/nv4/nv4_08_discord_links.png" alt="Trao đổi link trên Discord" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>08 · Discord Links:</strong> Khởi tạo &amp; chia sẻ đường dẫn nhóm.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv4-team" data-src="assets/images/nv4/nv4_09_discord_docs.png" data-caption="Nhóm 1 (09/10) · Trao đổi tiến độ kịch bản Part 2 và chọn lọc ảnh minh họa trên Discord">
+              <img src="assets/images/nv4/nv4_09_discord_docs.png" alt="Trao đổi kịch bản trên Discord" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>09 · Discord Script:</strong> Báo tiến độ Part 2 &amp; rà soát ảnh.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv4-team" data-src="assets/images/nv4/nv4_10_discord_dir.png" data-caption="Nhóm 1 (10/10) · Điều phối bàn giao thư mục ảnh dựng video và nhắc kéo thẻ Trello">
+              <img src="assets/images/nv4/nv4_10_discord_dir.png" alt="Điều phối bàn giao ảnh trên Discord" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>10 · Discord Handoff:</strong> Bàn giao tư liệu &amp; nhắc kéo thẻ Trello.</figcaption>
+          </figure>
+        </div>
+
+        <h3 style="margin-top:26px;">Nhóm 2 — Tự động hóa quy trình Zapier (5 ảnh kiểm thử &amp; kích hoạt ON)</h3>
+        <div class="evidence-grid">
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv4-zapier" data-src="assets/images/nv4/nv4_zapier_01_dashboard.jpeg" data-caption="Zapier (01/05) · Dashboard chính tài khoản Zapier sau khi khởi tạo">
+              <img src="assets/images/nv4/nv4_zapier_01_dashboard.jpeg" alt="Zapier Dashboard" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>Zap 01:</strong> Dashboard Zapier sẵn sàng khởi tạo quy trình.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv4-zapier" data-src="assets/images/nv4/nv4_zapier_02_trigger.png" data-caption="Zapier (02/05) · Cấu hình Trigger Google Forms (Test báo cáo) &amp; Test trigger nhận Form Response B thành công">
+              <img src="assets/images/nv4/nv4_zapier_02_trigger.png" alt="Zapier Trigger Google Forms" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>Zap 02:</strong> Trigger Google Forms <em>“Test báo cáo”</em> bắt dữ liệu thành công.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv4-zapier" data-src="assets/images/nv4/nv4_zapier_03_action.jpeg" data-caption="Zapier (03/05) · Cấu hình Action Gmail ánh xạ biến động To (Email) và Body (Họ và Tên)">
+              <img src="assets/images/nv4/nv4_zapier_03_action.jpeg" alt="Zapier Action Gmail" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>Zap 03:</strong> Action Gmail ánh xạ biến động <code>Email</code> &amp; <code>Họ và Tên</code>.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv4-zapier" data-src="assets/images/nv4/nv4_zapier_04_published.jpeg" data-caption="Zapier (04/05) · Zap Chao mung thanh vien moi – CLB đã xuất bản ở trạng thái Published / ON">
+              <img src="assets/images/nv4/nv4_zapier_04_published.jpeg" alt="Zapier Published ON" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>Zap 04:</strong> Quy trình chính thức bật trạng thái <strong>Published / ON</strong>.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv4-zapier" data-src="assets/images/nv4/nv4_zapier_05_gmail_sent.jpeg" data-caption="Zapier (05/05) · Email chào mừng gửi tự động nằm trong hộp thư Đã gửi (Sent) Gmail (ID 1a279e61723561c7)">
+              <img src="assets/images/nv4/nv4_zapier_05_gmail_sent.jpeg" alt="Email gửi tự động trong Gmail Sent" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>Zap 05:</strong> Xác nhận thư chào mừng tự động trong hộp thư <strong>Gmail Sent</strong>.</figcaption>
+          </figure>
+        </div>
+
+        <div class="doc-bar">
+          <div class="doc-bar-info">
+            <strong>📁 Bộ 2 tệp báo cáo gốc Nhiệm vụ 4</strong>
+            <span>Nhật ký hợp tác trực tuyến (.docx) &amp; Báo cáo tự động hóa Zapier (.pdf)</span>
+          </div>
+          <div class="doc-bar-actions">
+            <a class="btn btn-primary btn-sm" href="assets/docs/nv4_quy_trinh_tu_dong_zapier.pdf" target="_blank" rel="noopener">Xem PDF Zapier ↗</a>
+            <a class="btn btn-secondary btn-sm" href="assets/docs/nv4_hop_tac_truc_tuyen.docx" download>Tải báo cáo nhóm (.docx) ↓</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- (d) BÀI HỌC RÚT RA -->
+      <section class="panel">
+        <div class="panel-head">
+          <span class="part-badge">(d)</span>
+          <h2>Bài học rút ra</h2>
+        </div>
+        <ol class="rich-list">
+          <li><strong>Công cụ tốt chưa đủ — quy ước làm việc (SOP) mới quyết định hiệu suất:</strong> Nếu không thống nhất quy tắc đặt tên file, phân vùng sửa chữ và nơi ghim link thì nhóm vẫn hỗn loạn dù dùng nhiều công cụ hiện đại.</li>
+          <li><strong>Tự động hóa No-code mở ra đòn bẩy thời gian lớn cho sinh viên:</strong> Chỉ với 2 bước <code>Trigger → Action</code> trên Zapier, sinh viên khối kinh tế có thể tự động hóa các tác vụ hành chính lặp lại ở CLB mà không cần lập trình sâu.</li>
+          <li><strong>Tư duy Single Source of Truth</strong> giúp mọi thành viên luôn làm việc trên phiên bản mới nhất, giữ tinh thần cộng tác nhẹ nhàng dù lịch học lệch nhau hoàn toàn.</li>
+        </ol>
+      </section>
+
+      <nav class="page-nav" aria-label="Điều hướng giữa các nhiệm vụ">
+        <a class="btn btn-secondary pn-prev" href="nv3.html">← Nhiệm vụ 3: Viết Prompt</a>
+        <a class="btn btn-secondary pn-all" href="index.html#du-an">Tất cả dự án</a>
+        <a class="btn btn-primary pn-next" href="nv5.html">Nhiệm vụ 5: Sáng tạo nội dung AI →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>✦ Bùi Minh Phương · Digital Portfolio</h3>
+          <p>MSSV: <span class="mono">26052213</span> · Ngành Tài chính – Ngân hàng · Trường Đại học Kinh tế – ĐHQGHN (UEB)</p>
+          <p>Email liên hệ: <a class="mono" href="mailto:mphuongz1303@gmail.com">mphuongz1303@gmail.com</a></p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Trang chủ</a>
+          <a href="index.html#ve-minh">Về mình</a>
+          <a href="index.html#du-an">6 Dự án</a>
+          <a href="tongket.html">Tổng kết</a>
+        </div>
+      </div>
+
+      <div class="ai-disclosure">
+        <strong>Khai báo minh bạch sử dụng AI:</strong> Toàn bộ nội dung học thuật, số liệu thực chứng, ảnh chụp minh chứng thực tế và cảm nhận phản chiếu trong Portfolio này đều do sinh viên <strong>Bùi Minh Phương</strong> trực tiếp thực hiện, kiểm chứng và chịu trách nhiệm 100%. Công cụ AI hỗ trợ lập trình giao diện được sử dụng minh bạch ở khâu thiết kế bố cục HTML/CSS/JS tĩnh và tối ưu hiển thị đa thiết bị cho website này.
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Bùi Minh Phương · Học phần Nhập môn Công nghệ số &amp; Ứng dụng Trí tuệ nhân tạo</span>
+        <button type="button" class="btn btn-secondary btn-sm" data-scroll-top>Lên đầu trang ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nhiệm vụ 2: Tìm kiếm &amp; đánh giá thông tin học thuật — Bùi Minh Phương</title>
+  <meta name="description" content="Nhiệm vụ 2 (Mục 2.4): 6 chuỗi truy vấn 7+ toán tử nâng cao và kiểm định CRAAP Test 12 nguồn học thuật Q1/quốc tế về Robo-advisors &amp; Behavioral Biases." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=DM+Serif+Display:ital@1&family=Lora:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark">MP</span>
+        <span>Bùi Minh Phương</span>
+        <span class="brand-sub">UEB · 2026</span>
+      </a>
+
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-menu">
+          <li><a class="nav-link" href="index.html">Trang chủ</a></li>
+          <li><a class="nav-link" href="index.html#ve-minh">Về mình</a></li>
+          <li class="nav-dropdown">
+            <button type="button" class="nav-link dropdown-trigger active" aria-expanded="false" aria-haspopup="true">
+              Dự án <span class="dropdown-caret" aria-hidden="true">▾</span>
+            </button>
+            <div class="dropdown-panel" role="menu">
+              <a class="dropdown-item" href="index.html#du-an" role="menuitem"><span class="di-num">✦</span><span>Tất cả 6 Dự án học tập</span></a>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="nv1.html" role="menuitem"><span class="di-num">01</span><span>Quản lý tệp &amp; dữ liệu số</span></a>
+              <a class="dropdown-item active" href="nv2.html" role="menuitem"><span class="di-num">02</span><span>Tìm kiếm &amp; đánh giá học thuật</span></a>
+              <a class="dropdown-item" href="nv3.html" role="menuitem"><span class="di-num">03</span><span>Viết Prompt hiệu quả</span></a>
+              <a class="dropdown-item" href="nv4.html" role="menuitem"><span class="di-num">04</span><span>Hợp tác trực tuyến &amp; Zapier</span></a>
+              <a class="dropdown-item" href="nv5.html" role="menuitem"><span class="di-num">05</span><span>Sáng tạo nội dung với AI</span></a>
+              <a class="dropdown-item" href="nv6.html" role="menuitem"><span class="di-num">06</span><span>Sử dụng AI có trách nhiệm</span></a>
+            </div>
+          </li>
+          <li><a class="nav-link" href="tongket.html">Tổng kết</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Mở menu điều hướng">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul class="mobile-links">
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="index.html#ve-minh">Về mình</a></li>
+        <li>
+          <a href="index.html#du-an">Dự án học tập (NV1 – NV6)</a>
+          <div class="mobile-sub">
+            <a href="nv1.html">NV1 · Quản lý tệp &amp; dữ liệu số</a>
+            <a class="active" href="nv2.html">NV2 · Tìm kiếm &amp; đánh giá học thuật</a>
+            <a href="nv3.html">NV3 · Viết Prompt hiệu quả</a>
+            <a href="nv4.html">NV4 · Hợp tác trực tuyến &amp; Zapier</a>
+            <a href="nv5.html">NV5 · Sáng tạo nội dung với AI</a>
+            <a href="nv6.html">NV6 · Sử dụng AI có trách nhiệm</a>
+          </div>
+        </li>
+        <li><a href="tongket.html">Tổng kết &amp; Tự đánh giá</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Đường dẫn trang">
+        <a href="index.html">Trang chủ</a>
+        <span class="sep">/</span>
+        <a href="index.html#du-an">Dự án</a>
+        <span class="sep">/</span>
+        <span>Nhiệm vụ 2: Tìm kiếm &amp; đánh giá thông tin học thuật</span>
+      </nav>
+
+      <section class="page-hero">
+        <span class="sec-eyebrow">NHIỆM VỤ 02 · BÀI 2 – MỤC 2.4</span>
+        <h1>Tìm kiếm &amp; đánh giá thông tin học thuật</h1>
+        <p>Chủ đề nghiên cứu chuyên sâu: <strong>Robo-advisors &amp; Thiên vị tâm lý hành vi (Behavioral Biases) trong Fintech</strong> — kết hợp 6 chuỗi truy vấn dùng 7+ toán tử nâng cao và kiểm định CRAAP Test cho 12 nguồn Q1/quốc tế.</p>
+        <div class="page-hero-bar">
+          <div class="tags" style="margin-bottom:0;">
+            <span class="tag">OpenAlex · Semantic Scholar</span>
+            <span class="tag">7+ Toán tử nâng cao</span>
+            <span class="tag">CRAAP 12 nguồn</span>
+            <span class="tag">Ảnh 16:10 thực tế</span>
+          </div>
+          <a class="btn btn-primary btn-sm" href="assets/docs/nv2_tim_kiem_danh_gia_thong_tin.pdf" target="_blank" rel="noopener">Mở báo cáo PDF gốc ↗</a>
+        </div>
+      </section>
+
+      <!-- (a) MỤC TIÊU -->
+      <section class="panel">
+        <div class="panel-head">
+          <span class="part-badge">(a)</span>
+          <h2>Mục tiêu bài tập</h2>
+        </div>
+        <ul class="rich-list">
+          <li><strong>Xác định bài toán nghiên cứu có chiều sâu:</strong> Đánh giá cách các thuật toán AI trong <em>Robo-advisors</em> khắc phục thiên vị tâm lý hành vi của nhà đầu tư cá nhân (giao dịch quá đà, tâm lý bầy đàn), đồng thời phân tích giới hạn của hệ thống thuật toán trong giai đoạn thị trường biến động mạnh (khảo sát <em>Betterment, Wealthfront</em> và thị trường mới nổi bao gồm Việt Nam).</li>
+          <li><strong>Thành thạo toán tử tìm kiếm nâng cao:</strong> Kết hợp linh hoạt <strong>7+ toán tử</strong> (<code>""</code>, <code>AND</code>, <code>OR</code>, <code>-</code>, <code>site:</code>, <code>filetype:</code>, <code>intitle:</code>, <code>2018..2024</code>) để lọc nhiễu và truy xuất chính xác nguồn Q1/FT50 và báo cáo quốc tế.</li>
+          <li><strong>Thẩm định nguồn nghiêm ngặt:</strong> Áp dụng khung <strong>CRAAP Test</strong> (thang 25 điểm) cùng 5 tiêu chuẩn học thuật để phản biện ưu – nhược điểm của <strong>12 tài liệu tham khảo</strong>.</li>
+        </ul>
+      </section>
+
+      <!-- (b) QUY TRÌNH & PHÂN TÍCH -->
+      <section class="panel">
+        <div class="panel-head">
+          <span class="part-badge">(b)</span>
+          <h2>Chiến lược 3 lớp, 6 Chuỗi truy vấn &amp; Bảng CRAAP Test</h2>
+        </div>
+
+        <h3>1. Bộ 6 Chuỗi truy vấn sử dụng 7+ toán tử nâng cao</h3>
+        <div class="op-pills">
+          <span class="op">"" (Chính xác)</span><span class="op">AND</span><span class="op">OR</span>
+          <span class="op">- (Loại trừ)</span><span class="op">site:</span><span class="op">filetype:</span>
+          <span class="op">intitle:</span><span class="op">2018..2024</span>
+        </div>
+
+        <div class="q-list">
+          <div class="q-card">
+            <div class="q-head"><span>Q1 · Cốt lõi học thuật</span><span class="q-src">OpenAlex · 1.107 kq</span></div>
+            <div class="q-str"><span class="hl2">"robo-advisors"</span> <span class="hl">AND</span> <span class="hl2">"behavioral biases"</span></div>
+          </div>
+          <div class="q-card">
+            <div class="q-head"><span>Q2 · Mở rộng &amp; loại nhiễu crypto</span><span class="q-src">Scholar / OpenAlex</span></div>
+            <div class="q-str">(<span class="hl2">"robo-advisor"</span> <span class="hl">OR</span> <span class="hl2">"automated investing"</span>) <span class="hl">AND</span> (<span class="hl2">"behavioral bias"</span> <span class="hl">OR</span> <span class="hl2">"portfolio diversification"</span>) <span class="hl">-cryptocurrency -NFT</span></div>
+          </div>
+          <div class="q-card">
+            <div class="q-head"><span>Q3 · Báo cáo PDF quốc tế</span><span class="q-src">DuckDuckGo PDF</span></div>
+            <div class="q-str"><span class="hl2">"robo-advisor"</span> <span class="hl">filetype:pdf</span> (<span class="hl">site:</span>oecd.org <span class="hl">OR</span> <span class="hl">site:</span>worldbank.org <span class="hl">OR</span> <span class="hl">site:</span>cfainstitute.org)</div>
+          </div>
+          <div class="q-card">
+            <div class="q-head"><span>Q4 · Lọc tiêu đề Q1 (2018–2024)</span><span class="q-src">Oxford / Elsevier</span></div>
+            <div class="q-str"><span class="hl">intitle:</span><span class="hl2">"robo-advisors"</span> <span class="hl">AND</span> (<span class="hl">site:</span>academic.oup.com <span class="hl">OR</span> <span class="hl">site:</span>sciencedirect.com) <span class="hl">2018..2024</span></div>
+          </div>
+          <div class="q-card">
+            <div class="q-head"><span>Q5 · Dữ liệu pháp lý SEC</span><span class="q-src">U.S. SEC</span></div>
+            <div class="q-str"><span class="hl">site:</span>sec.gov <span class="hl2">"robo-advisor"</span> <span class="hl2">"assets under management"</span> <span class="hl">filetype:pdf</span></div>
+          </div>
+          <div class="q-card">
+            <div class="q-head"><span>Q6 · Bối cảnh Việt Nam</span><span class="q-src">Tạp chí nội địa</span></div>
+            <div class="q-str">(<span class="hl2">"robo-advisor"</span> <span class="hl">OR</span> <span class="hl2">"cố vấn tài chính tự động"</span>) <span class="hl">AND</span> <span class="hl2">"Việt Nam"</span> <span class="hl">site:vn</span></div>
+          </div>
+        </div>
+
+        <h3>2. Chiến lược tìm kiếm 3 lớp (Trước vs Sau khi dùng toán tử)</h3>
+        <div class="layers">
+          <div class="layer">
+            <span class="ln">Lớp 01 · Broad Discovery</span>
+            <h4>Khám phá từ khóa rộng</h4>
+            <p>Gõ từ khóa đơn lẻ <code>robo-advisor</code> trả về hàng chục nghìn kết quả lẫn quảng cáo nền tảng, blog chưa kiểm chứng và nhiễu tiền mã hóa/NFT.</p>
+          </div>
+          <div class="layer">
+            <span class="ln">Lớp 02 · Precision Filtering</span>
+            <h4>Thu hẹp Boolean &amp; CSDL Q1</h4>
+            <p>Kết hợp 7+ toán tử trên OpenAlex khoanh gọn về đúng <strong>1.107 công trình</strong>, nổi bật bài Q1 <em>J. Behavioral &amp; Experimental Finance</em> (279 trích dẫn).</p>
+          </div>
+          <div class="layer">
+            <span class="ln">Lớp 03 · Primary Verification</span>
+            <h4>Truy nguồn sơ cấp &amp; Kiểm định</h4>
+            <p>Tải trực tiếp PDF gốc World Bank/OECD/CFA và đối chiếu số lượt trích dẫn thực (472 trích dẫn — <em>D’Acunto et al., 2019</em>) trên Semantic Scholar.</p>
+          </div>
+        </div>
+
+        <h3>3. Bảng thẩm định chất lượng 12 nguồn tài liệu theo chuẩn CRAAP Test</h3>
+        <div class="craap-stats">
+          <div class="cs"><strong>12</strong><span>Nguồn đã kiểm định</span></div>
+          <div class="cs"><strong>8 / 12</strong><span>Xếp hạng Xuất sắc</span></div>
+          <div class="cs"><strong>22.8</strong><span>Điểm TB / 25</span></div>
+          <div class="cs"><strong>05</strong><span>Nhóm nguồn độc lập</span></div>
+        </div>
+
+        <div class="tbl-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Tài liệu &amp; Tác giả</th>
+                <th>Loại / CSDL</th>
+                <th>C·R·A·A·P</th>
+                <th>Tổng</th>
+                <th>Nhận xét phản biện (Ưu &amp; Nhược điểm)</th>
+                <th>Xếp hạng</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td><em>The Promises and Pitfalls of Robo-Advisors</em> (D’Acunto, Prabhala &amp; Rossi, 2019)</td><td>Q1/FT50 · Oxford (<em>RFS</em>)</td><td>4·5·5·5·5</td><td class="score">24/25</td><td>Dữ liệu giao dịch thực tế chứng minh AI giảm thiên vị hành vi. Hạn chế: tập trung tại Mỹ.</td><td><span class="rank r-xs">Xuất sắc</span></td></tr>
+              <tr><td>2</td><td><em>Robo-Advising: A New Era of Investment Management?</em> (Lam, 2021)</td><td>Q1 · <em>J. Financial Stability</em></td><td>5·4·5·5·5</td><td class="score">24/25</td><td>Mô hình toán học sâu về rủi ro hệ thống. Hạn chế: ít phân tích tâm lý NĐT cá nhân.</td><td><span class="rank r-xs">Xuất sắc</span></td></tr>
+              <tr><td>3</td><td><em>Robo-Advisors: Investing through AI</em> (Maeso &amp; Gonzales, 2020)</td><td>Sách · Palgrave Macmillan</td><td>4·5·5·4·5</td><td class="score">23/25</td><td>Hệ thống toàn diện từ lý thuyết MPT đến UI. Hạn chế: thiếu dữ liệu giao dịch thời gian thực.</td><td><span class="rank r-xs">Xuất sắc</span></td></tr>
+              <tr><td>4</td><td><em>Automated Wealth Management</em> (CFA Institute, 2020)</td><td>Báo cáo · CFA Institute</td><td>4·5·5·4·4</td><td class="score">22/25</td><td>Khảo sát chuyên gia CFA toàn cầu. Hạn chế: không bóc tách mã nguồn thuật toán độc quyền.</td><td><span class="rank r-xs">Xuất sắc</span></td></tr>
+              <tr><td>5</td><td><em>User Adoption of Robo-Advisors: Extended TAM</em> (Ryll et al., 2020)</td><td>Q1 · <em>J. Behav. Exp. Finance</em></td><td>4·4·4·5·5</td><td class="score">22/25</td><td>Mô hình SEM + TAM giải mã niềm tin công nghệ. Hạn chế: mẫu khảo sát giới hạn khung thời gian.</td><td><span class="rank r-rt">Rất tốt</span></td></tr>
+              <tr><td>6</td><td><em>How Robo-Advisors Achieve Portfolio Diversification</em> (Bekkert et al., 2022)</td><td>Q1 · <em>Financial Analysts J.</em></td><td>5·5·5·5·5</td><td class="score">25/25</td><td>Phân tích thực nghiệm tối ưu hóa phân bổ tài sản &amp; thuế tự động. Hạn chế: chưa mở rộng tài sản số mới.</td><td><span class="rank r-xs">Xuất sắc</span></td></tr>
+              <tr><td>7</td><td><em>The Robo-Advantage: Digital Wealth Management</em> (Deloitte, 2021)</td><td>Báo cáo · Deloitte Insights</td><td>4·4·4·4·3</td><td class="score">19/25</td><td>Số liệu thị trường phong phú về mô hình kinh doanh. Hạn chế: thiên hướng thương mại hơn hàn lâm.</td><td><span class="rank r-t">Tốt</span></td></tr>
+              <tr><td>8</td><td><em>Ứng dụng Robo-Advisor tại Việt Nam</em> (Nguyễn &amp; Phạm, 2022)</td><td>Tạp chí Thị trường TCTT</td><td>5·5·3·3·4</td><td class="score">20/25</td><td>Phản ánh sát khung pháp lý &amp; rào cản tâm lý tại VN. Hạn chế: thống kê mô tả, cỡ mẫu nhỏ.</td><td><span class="rank r-k">Khá</span></td></tr>
+              <tr><td>9</td><td><em>Robo-Advisory vs. Human Advisory</em> (Tertilt &amp; Scholz, 2018)</td><td>Q1 · <em>J. Asset Management</em></td><td>3·5·4·5·5</td><td class="score">22/25</td><td>Kiểm định đối chứng trực tiếp hiệu suất AI vs con người. Hạn chế: công bố năm 2018.</td><td><span class="rank r-rt">Rất tốt</span></td></tr>
+              <tr><td>10</td><td><em>Fintech in Personal Finance</em> (World Bank, 2021)</td><td>Chính sách · World Bank</td><td>4·5·5·5·5</td><td class="score">24/25</td><td>Đánh giá rõ tác động tới phổ cập tài chính (Financial Inclusion). Hạn chế: thiên về vĩ mô.</td><td><span class="rank r-xs">Xuất sắc</span></td></tr>
+              <tr><td>11</td><td><em>AI and Machine Learning in Asset Management</em> (OECD, 2021)</td><td>Chính sách · OECD</td><td>4·5·5·5·5</td><td class="score">24/25</td><td>Cảnh báo sắc bén rủi ro <em>Algorithmic Herding</em> &amp; pháp lý. Hạn chế: ít đi sâu hành vi cá nhân.</td><td><span class="rank r-xs">Xuất sắc</span></td></tr>
+              <tr><td>12</td><td><em>U.S. SEC Robo-Advisor Disclosure Data</em> (SEC, 2023)</td><td>Dữ liệu mở · U.S. SEC</td><td>5·5·5·5·5</td><td class="score">25/25</td><td>Dữ liệu pháp lý chính thống về AUM và biểu phí. Hạn chế: dữ liệu thô, cần làm sạch.</td><td><span class="rank r-xs">Xuất sắc</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout">
+          <strong>Ba kết luận khoa học cốt lõi:</strong> (1) Thuật toán Robo-advisor giảm chi phí giao dịch và khắc phục thiên vị tâm lý cá nhân (<em>D’Acunto et al., 2019; Bekkert et al., 2022</em>); (2) Tiềm ẩn rủi ro <em>“bầy đàn thuật toán” (Algorithmic Herding)</em> khi khủng hoảng (<em>OECD, 2021; World Bank, 2021</em>); (3) Tại Việt Nam cần hoàn thiện hành lang pháp lý và giáo dục tài chính để củng cố niềm tin nhà đầu tư (<em>Nguyễn &amp; Phạm, 2022</em>).
+        </div>
+      </section>
+
+      <!-- (c) SẢN PHẨM & MINH CHỨNG -->
+      <section class="panel">
+        <div class="panel-head">
+          <span class="part-badge">(c)</span>
+          <h2>Minh chứng tìm kiếm thực tế (Ảnh 16:10) &amp; Báo cáo PDF</h2>
+        </div>
+        <p>Bộ 3 ảnh chụp màn hình tìm kiếm &amp; kiểm chứng thực tế trên các cổng học thuật mở và công cụ tìm kiếm (bấm vào ảnh để phóng to xem chi tiết câu truy vấn và số lượt trích dẫn).</p>
+
+        <div class="evidence-grid">
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv2-gallery" data-src="assets/images/nv2/nv2_01_openalex_boolean_16x10.png" data-caption="Minh chứng 1 · Truy vấn Boolean &quot;robo-advisors&quot; AND &quot;behavioral biases&quot; trên OpenAlex (1.107 công trình)">
+              <img src="assets/images/nv2/nv2_01_openalex_boolean_16x10.png" alt="Truy vấn Boolean trên OpenAlex" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>Ảnh 01 (OpenAlex):</strong> Truy vấn Boolean trả về 1.107 công trình, lọc Open Access &amp; năm xuất bản.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv2-gallery" data-src="assets/images/nv2/nv2_02_duckduckgo_site_pdf_16x10.png" data-caption="Minh chứng 2 · Kết hợp filetype:pdf và site: (OECD, World Bank, CFA Institute) trên DuckDuckGo">
+              <img src="assets/images/nv2/nv2_02_duckduckgo_site_pdf_16x10.png" alt="Truy vấn filetype:pdf và site: trên DuckDuckGo" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>Ảnh 02 (DuckDuckGo):</strong> Ghép <code>filetype:pdf</code> + <code>site:</code> truy thẳng báo cáo gốc OECD, World Bank, CFA.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv2-gallery" data-src="assets/images/nv2/nv2_03_semanticscholar_q1_verify_16x10.png" data-caption="Minh chứng 3 · Kiểm chứng bài báo Q1/FT50 D'Acunto, Prabhala &amp; Rossi (2019) với 472 trích dẫn trên Semantic Scholar">
+              <img src="assets/images/nv2/nv2_03_semanticscholar_q1_verify_16x10.png" alt="Kiểm chứng nguồn Q1 trên Semantic Scholar" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>Ảnh 03 (Semantic Scholar):</strong> Xác minh nguồn sơ cấp Q1/FT50 (472 trích dẫn, DOI &amp; PDF).</figcaption>
+          </figure>
+        </div>
+
+        <div class="doc-bar">
+          <div class="doc-bar-info">
+            <strong>📑 Tệp báo cáo PDF gốc Nhiệm vụ 2 (7 trang)</strong>
+            <span>Tìm kiếm và đánh giá thông tin học thuật — đầy đủ Danh mục 12 tài liệu tham khảo</span>
+          </div>
+          <div class="doc-bar-actions">
+            <a class="btn btn-primary btn-sm" href="assets/docs/nv2_tim_kiem_danh_gia_thong_tin.pdf" target="_blank" rel="noopener">Xem PDF ↗</a>
+            <a class="btn btn-secondary btn-sm" href="assets/docs/nv2_tim_kiem_danh_gia_thong_tin.pdf" download>Tải về ↓</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- (d) BÀI HỌC RÚT RA -->
+      <section class="panel">
+        <div class="panel-head">
+          <span class="part-badge">(d)</span>
+          <h2>Bài học rút ra</h2>
+        </div>
+        <ol class="rich-list">
+          <li><strong>Toán tử tìm kiếm giúp “nói chuyện chính xác” với cơ sở dữ liệu:</strong> Chỉ riêng việc ghép <code>filetype:pdf</code> + <code>site:</code> đã đưa thẳng tới báo cáo gốc của World Bank/OECD/CFA thay vì hàng chục bài blog dẫn lại thiếu kiểm chứng.</li>
+          <li><strong>Không có nguồn nào hoàn hảo 100%:</strong> Ngay cả bài Q1/FT50 (<em>D’Acunto et al., 2019</em>) cũng giới hạn phạm vi địa lý tại Mỹ, còn báo cáo Deloitte có góc nhìn thương mại — phản biện nguồn giúp bài viết học thuật khách quan và cân bằng hơn hẳn.</li>
+          <li><strong>Thẩm định nguồn là lớp phòng thủ trước khi dùng AI:</strong> Làm chủ tạp chí Q1 và dữ liệu mở (SEC, FRED) tạo nền tảng vững chắc để phát hiện ảo giác dữ liệu ở Nhiệm vụ 6.</li>
+        </ol>
+      </section>
+
+      <nav class="page-nav" aria-label="Điều hướng giữa các nhiệm vụ">
+        <a class="btn btn-secondary pn-prev" href="nv1.html">← Nhiệm vụ 1: Quản lý tệp</a>
+        <a class="btn btn-secondary pn-all" href="index.html#du-an">Tất cả dự án</a>
+        <a class="btn btn-primary pn-next" href="nv3.html">Nhiệm vụ 3: Viết Prompt hiệu quả →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>✦ Bùi Minh Phương · Digital Portfolio</h3>
+          <p>MSSV: <span class="mono">26052213</span> · Ngành Tài chính – Ngân hàng · Trường Đại học Kinh tế – ĐHQGHN (UEB)</p>
+          <p>Email liên hệ: <a class="mono" href="mailto:mphuongz1303@gmail.com">mphuongz1303@gmail.com</a></p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Trang chủ</a>
+          <a href="index.html#ve-minh">Về mình</a>
+          <a href="index.html#du-an">6 Dự án</a>
+          <a href="tongket.html">Tổng kết</a>
+        </div>
+      </div>
+
+      <div class="ai-disclosure">
+        <strong>Khai báo minh bạch sử dụng AI:</strong> Toàn bộ nội dung học thuật, số liệu thực chứng, ảnh chụp minh chứng thực tế và cảm nhận phản chiếu trong Portfolio này đều do sinh viên <strong>Bùi Minh Phương</strong> trực tiếp thực hiện, kiểm chứng và chịu trách nhiệm 100%. Công cụ AI hỗ trợ lập trình giao diện được sử dụng minh bạch ở khâu thiết kế bố cục HTML/CSS/JS tĩnh và tối ưu hiển thị đa thiết bị cho website này.
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Bùi Minh Phương · Học phần Nhập môn Công nghệ số &amp; Ứng dụng Trí tuệ nhân tạo</span>
+        <button type="button" class="btn btn-secondary btn-sm" data-scroll-top>Lên đầu trang ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

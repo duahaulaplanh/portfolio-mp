@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nhiệm vụ 3: Viết Prompt hiệu quả cho học tập — Bùi Minh Phương</title>
+  <meta name="description" content="Nhiệm vụ 3 (Mục 3.4): 3 tác vụ theo thang Bloom, đối chiếu 3 cấp độ Prompt trên ChatGPT, phân tích cơ chế LLM và bộ khung R-T-C-S-F." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=DM+Serif+Display:ital@1&family=Lora:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark">MP</span>
+        <span>Bùi Minh Phương</span>
+        <span class="brand-sub">UEB · 2026</span>
+      </a>
+
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-menu">
+          <li><a class="nav-link" href="index.html">Trang chủ</a></li>
+          <li><a class="nav-link" href="index.html#ve-minh">Về mình</a></li>
+          <li class="nav-dropdown">
+            <button type="button" class="nav-link dropdown-trigger active" aria-expanded="false" aria-haspopup="true">
+              Dự án <span class="dropdown-caret" aria-hidden="true">▾</span>
+            </button>
+            <div class="dropdown-panel" role="menu">
+              <a class="dropdown-item" href="index.html#du-an" role="menuitem"><span class="di-num">✦</span><span>Tất cả 6 Dự án học tập</span></a>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="nv1.html" role="menuitem"><span class="di-num">01</span><span>Quản lý tệp &amp; dữ liệu số</span></a>
+              <a class="dropdown-item" href="nv2.html" role="menuitem"><span class="di-num">02</span><span>Tìm kiếm &amp; đánh giá học thuật</span></a>
+              <a class="dropdown-item active" href="nv3.html" role="menuitem"><span class="di-num">03</span><span>Viết Prompt hiệu quả</span></a>
+              <a class="dropdown-item" href="nv4.html" role="menuitem"><span class="di-num">04</span><span>Hợp tác trực tuyến &amp; Zapier</span></a>
+              <a class="dropdown-item" href="nv5.html" role="menuitem"><span class="di-num">05</span><span>Sáng tạo nội dung với AI</span></a>
+              <a class="dropdown-item" href="nv6.html" role="menuitem"><span class="di-num">06</span><span>Sử dụng AI có trách nhiệm</span></a>
+            </div>
+          </li>
+          <li><a class="nav-link" href="tongket.html">Tổng kết</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Mở menu điều hướng">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul class="mobile-links">
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="index.html#ve-minh">Về mình</a></li>
+        <li>
+          <a href="index.html#du-an">Dự án học tập (NV1 – NV6)</a>
+          <div class="mobile-sub">
+            <a href="nv1.html">NV1 · Quản lý tệp &amp; dữ liệu số</a>
+            <a href="nv2.html">NV2 · Tìm kiếm &amp; đánh giá học thuật</a>
+            <a class="active" href="nv3.html">NV3 · Viết Prompt hiệu quả</a>
+            <a href="nv4.html">NV4 · Hợp tác trực tuyến &amp; Zapier</a>
+            <a href="nv5.html">NV5 · Sáng tạo nội dung với AI</a>
+            <a href="nv6.html">NV6 · Sử dụng AI có trách nhiệm</a>
+          </div>
+        </li>
+        <li><a href="tongket.html">Tổng kết &amp; Tự đánh giá</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Đường dẫn trang">
+        <a href="index.html">Trang chủ</a>
+        <span class="sep">/</span>
+        <a href="index.html#du-an">Dự án</a>
+        <span class="sep">/</span>
+        <span>Nhiệm vụ 3: Viết Prompt hiệu quả cho các tác vụ học tập</span>
+      </nav>
+
+      <section class="page-hero">
+        <span class="sec-eyebrow">NHIỆM VỤ 03 · BÀI 3 – MỤC 3.4</span>
+        <h1>Viết Prompt hiệu quả cho các tác vụ học tập</h1>
+        <p>Thực nghiệm 3 tác vụ đại học theo <strong>Thang đo tư duy Bloom</strong> qua 3 cấp độ Prompt (Cơ bản → Cải tiến → Nâng cao), giải mã cơ chế vận hành của LLM và đóng gói bộ khung cá nhân <strong>R-T-C-S-F</strong>.</p>
+        <div class="page-hero-bar">
+          <div class="tags" style="margin-bottom:0;">
+            <span class="tag">ChatGPT (GPT-4o)</span>
+            <span class="tag">Thang Bloom · Feynman</span>
+            <span class="tag">Cơ chế LLM</span>
+            <span class="tag">Khung R-T-C-S-F</span>
+          </div>
+          <a class="btn btn-primary btn-sm" href="assets/docs/nv3_viet_prompt_hieu_qua.pdf" target="_blank" rel="noopener">Mở báo cáo PDF gốc ↗</a>
+        </div>
+      </section>
+
+      <!-- (a) MỤC TIÊU -->
+      <section class="panel">
+        <div class="panel-head">
+          <span class="part-badge">(a)</span>
+          <h2>Mục tiêu bài tập</h2>
+        </div>
+        <ol class="rich-list">
+          <li><strong>Tác vụ 1 (Tóm tắt &amp; Cấu trúc hóa):</strong> Giải quyết quá tải nhận thức và bẫy đọc thụ động khi xử lý bài báo Kinh tế vĩ mô Đông Nam Á (hồi quy dữ liệu bảng &gt;10.000 hộ gia đình, 2022–2025).</li>
+          <li><strong>Tác vụ 2 (Giải thích khái niệm phức tạp):</strong> Phá vỡ <em>ngụy tưởng về tri thức (Illusion of Explanatory Depth)</em> đối với khái niệm Lạm phát bằng <strong>Phương pháp Feynman</strong>.</li>
+          <li><strong>Tác vụ 3 (Tạo câu hỏi ôn tập &amp; bài tập định lượng):</strong> Chuyển sang <em>Active Retrieval Practice</em> với 5 câu trắc nghiệm Kinh tế vi mô có hàm số cụ thể (<code>Qd = 120 - 2P</code>, <code>Qs = 30 + 1P</code>, thuế <code>t = 3</code>).</li>
+        </ol>
+      </section>
+
+      <!-- (b) QUY TRÌNH & CƠ CHẾ LLM -->
+      <section class="panel">
+        <div class="panel-head">
+          <span class="part-badge">(b)</span>
+          <h2>So sánh tương tác 3 cấp độ Prompt &amp; Phân tích cơ chế LLM</h2>
+        </div>
+
+        <h3>1. Bảng so sánh tương tác (Chọn từng tác vụ để xem sự nâng cấp V1 → V3)</h3>
+        <div class="tabs" role="tablist" aria-label="Chọn tác vụ học tập">
+          <button type="button" class="tab active" role="tab" aria-selected="true" data-tab="0">Tác vụ 1: Vĩ mô ĐNA</button>
+          <button type="button" class="tab" role="tab" aria-selected="false" data-tab="1">Tác vụ 2: Lạm phát (Feynman)</button>
+          <button type="button" class="tab" role="tab" aria-selected="false" data-tab="2">Tác vụ 3: 5 câu Vi mô</button>
+        </div>
+
+        <div class="tab-body active" data-panel="0">
+          <div class="p-card">
+            <span class="p-badge b1">V1 · CƠ BẢN</span>
+            <h4>Không vai trò, không ràng buộc</h4>
+            <div class="p-text">“Hãy tóm tắt đoạn văn bản trên giúp tôi.”</div>
+            <div class="p-out"><strong>Kết quả:</strong> 2 đoạn ngắn nông, thiếu số liệu định lượng (24,5% / 4,2%) và không có phản biện.</div>
+          </div>
+          <div class="p-card">
+            <span class="p-badge b2">V2 · CẢI TIẾN</span>
+            <h4>Có gạch đầu dòng &amp; giới hạn từ</h4>
+            <div class="p-text">Gạch đầu dòng 3 mục: Câu hỏi nghiên cứu, Phương pháp thực nghiệm, Kết luận chính (~300 từ).</div>
+            <div class="p-out"><strong>Kết quả:</strong> Dễ đọc, đủ ý chính về lạm phát và lãi suất nhưng còn thụ động.</div>
+          </div>
+          <div class="p-card v3">
+            <span class="p-badge b3">V3 · NÂNG CAO</span>
+            <h4>Persona + 5 mục Executive Summary</h4>
+            <div class="p-text">Vai: Chuyên gia Vĩ mô → (1) Tổng quan (2) Phương pháp (3) Phát hiện kèm số liệu (4) Chính sách (5) 2 hạn chế nghiên cứu.</div>
+            <div class="p-out"><strong>Kết quả:</strong> Xuất sắc! Tự báo thiếu tên tác giả trong đoạn trích thay vì bịa đặt.</div>
+          </div>
+        </div>
+
+        <div class="tab-body" data-panel="1">
+          <div class="p-card">
+            <span class="p-badge b1">V1 · CƠ BẢN</span>
+            <h4>Định nghĩa sách giáo khoa</h4>
+            <div class="p-text">“Giải thích cho tôi khái niệm Lạm phát (Inflation) là gì?”</div>
+            <div class="p-out"><strong>Rủi ro:</strong> Dễ học thuộc lòng, vướng ngụy tưởng tri thức.</div>
+          </div>
+          <div class="p-card">
+            <span class="p-badge b2">V2 · CẢI TIẾN</span>
+            <h4>Nhắm đúng sinh viên năm nhất</h4>
+            <div class="p-text">Định nghĩa ngắn + 2 nguyên nhân (Cầu kéo, Chi phí đẩy) + 1 ví dụ đời sống.</div>
+            <div class="p-out"><strong>Kết quả:</strong> Dễ hiểu hơn nhưng thiếu bước kiểm chứng mức độ hiểu thật.</div>
+          </div>
+          <div class="p-card v3">
+            <span class="p-badge b3">V3 · NÂNG CAO</span>
+            <h4>Feynman + Chuỗi tư duy 4 bước</h4>
+            <div class="p-text">(1) Ẩn dụ bó rau/tiền xu không thuật ngữ → (2) Sơ đồ cơ chế → (3) Bảng so sánh 2 mặt (vay/cho vay, lương cố định/bất động sản) → (4) Câu hỏi tự kiểm tra.</div>
+            <div class="p-out"><strong>Kết quả:</strong> Hiểu sâu bản chất &amp; tác động phân phối thu nhập.</div>
+          </div>
+        </div>
+
+        <div class="tab-body" data-panel="2">
+          <div class="p-card">
+            <span class="p-badge b1">V1 · CƠ BẢN</span>
+            <h4>Quá rộng, không ma trận đề</h4>
+            <div class="p-text">“Tạo các câu hỏi trắc nghiệm ôn tập về môn Kinh tế vi mô.”</div>
+            <div class="p-out"><strong>Rủi ro:</strong> Thiếu bài tính toán, chỉ hỏi lý thuyết mức thấp.</div>
+          </div>
+          <div class="p-card">
+            <span class="p-badge b2">V2 · CẢI TIẾN</span>
+            <h4>Khoanh vùng chủ đề cụ thể</h4>
+            <div class="p-text">5 câu Cung – Cầu &amp; Độ co giãn, 4 phương án A–D kèm đáp án và giải thích ngắn.</div>
+            <div class="p-out"><strong>Kết quả:</strong> Có đáp án nhưng chưa phân tích vì sao 3 phương án còn lại sai.</div>
+          </div>
+          <div class="p-card v3">
+            <span class="p-badge b3">V3 · NÂNG CAO</span>
+            <h4>Trưởng bộ môn + Hàm định lượng</h4>
+            <div class="p-text">2 câu lý thuyết + 3 câu tính toán (Qd=120-2P, Qs=30+1P, Ed, thuế t=3, CS/PS), giải thích từng bước toán học và lý do đúng/sai của cả 4 phương án A–D.</div>
+            <div class="p-out"><strong>Kết quả:</strong> Sát cấu trúc đề thi đại học, kích hoạt Active Retrieval.</div>
+          </div>
+        </div>
+
+        <h3>2. Cơ chế vận hành LLM: Vì sao Prompt Nâng cao vượt trội?</h3>
+        <div class="llm-grid">
+          <div class="llm" style="--c:#b82046;">
+            <h4>1. Role / Persona</h4>
+            <p>Định hướng <strong>phân phối xác suất token</strong> qua cơ chế <em>Self-Attention</em> từ văn phong đại chúng sang chuẩn mực từ vựng và lập luận học thuật kinh tế – tài chính.</p>
+          </div>
+          <div class="llm" style="--c:#c44968;">
+            <h4>2. Chain-of-Thought (CoT)</h4>
+            <p>Mỗi bước trung gian (<code>P*, Q* → Ed → CS, PS</code>) trở thành <strong>bộ nhớ làm việc ngoài</strong> cho token tiếp theo, giảm mạnh lỗi nhảy cóc và sai đại số.</p>
+          </div>
+          <div class="llm" style="--c:#752439;">
+            <h4>3. Constraints &amp; Format</h4>
+            <p>Thu hẹp tập phương án trả lời (giảm <strong>entropy</strong>), triệt tiêu văn phong sáo rỗng và hạn chế hành vi “nói liều” khi dữ liệu nguồn bị thiếu.</p>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Điểm sáng thực nghiệm (quan sát từ Hình 3 &amp; 4):</strong> Ở Prompt Nâng cao, ChatGPT tự nhận diện chính xác rằng <em>“tên bài báo và tên tác giả chưa được dán kèm trong đoạn trích dẫn”</em> thay vì tự bịa đặt — chứng minh ràng buộc học thuật chặt chẽ giúp kiểm soát ảo giác ngay từ đầu.
+        </div>
+
+        <h3>3. Bộ khung Prompt cá nhân tái sử dụng: R-T-C-S-F</h3>
+        <div class="fw-row">
+          <div class="fw"><div class="letter">R</div><div class="lbl">Role</div><div class="desc">Vai trò chuyên gia</div></div>
+          <div class="fw"><div class="letter">T</div><div class="lbl">Task</div><div class="desc">Động từ &amp; mục tiêu</div></div>
+          <div class="fw"><div class="letter">C</div><div class="lbl">Context</div><div class="desc">Trình độ &amp; dữ liệu</div></div>
+          <div class="fw"><div class="letter">S</div><div class="lbl">Steps</div><div class="desc">Chuỗi tư duy (CoT)</div></div>
+          <div class="fw"><div class="letter">F</div><div class="lbl">Format</div><div class="desc">Định dạng &amp; giới hạn</div></div>
+        </div>
+      </section>
+
+      <!-- (c) SẢN PHẨM & MINH CHỨNG -->
+      <section class="panel">
+        <div class="panel-head">
+          <span class="part-badge">(c)</span>
+          <h2>Minh chứng thử nghiệm thực tế trên ChatGPT (4 ảnh)</h2>
+        </div>
+        <p>Đối chiếu trực tiếp đầu ra của ChatGPT (Tác vụ 1: Kinh tế vĩ mô Đông Nam Á) từ Prompt Cơ bản đến Prompt Nâng cao.</p>
+
+        <div class="evidence-grid evidence-grid-2">
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv3-gallery" data-src="assets/images/nv3/nv3_01_prompt_co_ban.jpeg" data-caption="Hình 1 · Phản hồi ChatGPT với Prompt Cơ bản — chỉ gồm 2 đoạn văn ngắn, thiếu số liệu định lượng">
+              <img src="assets/images/nv3/nv3_01_prompt_co_ban.jpeg" alt="ChatGPT Prompt Cơ bản" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>Hình 1 (Prompt V1 — Cơ bản):</strong> Văn bản 2 đoạn ngắn nông, không có phân mục hay số liệu.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv3-gallery" data-src="assets/images/nv3/nv3_02_prompt_cai_tien.png" data-caption="Hình 2 · Phản hồi ChatGPT với Prompt Cải tiến — gạch đầu dòng 3 nhóm ý rõ ràng trong khoảng 300 từ">
+              <img src="assets/images/nv3/nv3_02_prompt_cai_tien.png" alt="ChatGPT Prompt Cải tiến" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>Hình 2 (Prompt V2 — Cải tiến):</strong> Gạch đầu dòng rõ ràng, nắm đủ ý chính nhưng còn thụ động.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv3-gallery" data-src="assets/images/nv3/nv3_03_prompt_nang_cao_p1.png" data-caption="Hình 3 · Phản hồi ChatGPT với Prompt Nâng cao (Trang 1) — Tổng quan, Phương pháp và Phát hiện kèm số liệu 24,5% / 4,2%">
+              <img src="assets/images/nv3/nv3_03_prompt_nang_cao_p1.png" alt="ChatGPT Prompt Nâng cao Trang 1" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>Hình 3 (Prompt V3 — Trang 1):</strong> Bố cục <em>Academic Executive Summary</em> có số liệu thực chứng và tự báo thiếu tên tác giả.</figcaption>
+          </figure>
+
+          <figure class="ev-card">
+            <button type="button" class="ev-img-btn" data-lightbox="nv3-gallery" data-src="assets/images/nv3/nv3_04_prompt_nang_cao_p2.png" data-caption="Hình 4 · Phản hồi ChatGPT với Prompt Nâng cao (Trang 2) — Ý nghĩa chính sách, Phản biện &amp; 2 Hạn chế phương pháp">
+              <img src="assets/images/nv3/nv3_04_prompt_nang_cao_p2.png" alt="ChatGPT Prompt Nâng cao Trang 2" loading="lazy" />
+              <span class="zoom-pill">🔍 Phóng to</span>
+            </button>
+            <figcaption class="ev-cap"><strong>Hình 4 (Prompt V3 — Trang 2):</strong> Ý nghĩa chính sách và góc nhìn phản biện 2 hạn chế nghiên cứu.</figcaption>
+          </figure>
+        </div>
+
+        <div class="doc-bar">
+          <div class="doc-bar-info">
+            <strong>📑 Tệp báo cáo PDF gốc Nhiệm vụ 3</strong>
+            <span>Viết Prompt hiệu quả cho các tác vụ học tập (đầy đủ 3 tác vụ &amp; 9 phiên bản Prompt)</span>
+          </div>
+          <div class="doc-bar-actions">
+            <a class="btn btn-primary btn-sm" href="assets/docs/nv3_viet_prompt_hieu_qua.pdf" target="_blank" rel="noopener">Xem PDF ↗</a>
+            <a class="btn btn-secondary btn-sm" href="assets/docs/nv3_viet_prompt_hieu_qua.pdf" download>Tải về ↓</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- (d) BÀI HỌC RÚT RA -->
+      <section class="panel">
+        <div class="panel-head">
+          <span class="part-badge">(d)</span>
+          <h2>Bài học rút ra</h2>
+        </div>
+        <ol class="rich-list">
+          <li><strong>Chất lượng câu trả lời của AI tỷ lệ thuận với độ rõ ràng của tư duy người đặt lệnh:</strong> Prompt không phải “câu thần chú” mà là bản mô tả yêu cầu (<em>specification</em>) logic.</li>
+          <li><strong>Dùng AI để học sâu hơn, không phải đọc ít đi:</strong> Yêu cầu AI chỉ ra hạn chế hoặc đặt câu hỏi Feynman biến AI thành gia sư tương tác giúp phát hiện lỗ hổng kiến thức trước kỳ thi.</li>
+          <li><strong>Tách bạch dữ liệu cung cấp với kiến thức nền của AI:</strong> Luôn kiểm tra xem AI có thẳng thắn báo thiếu dữ kiện hay tự bịa ra để kiểm soát ảo giác ngay từ đầu.</li>
+        </ol>
+      </section>
+
+      <nav class="page-nav" aria-label="Điều hướng giữa các nhiệm vụ">
+        <a class="btn btn-secondary pn-prev" href="nv2.html">← Nhiệm vụ 2: Tìm kiếm học thuật</a>
+        <a class="btn btn-secondary pn-all" href="index.html#du-an">Tất cả dự án</a>
+        <a class="btn btn-primary pn-next" href="nv4.html">Nhiệm vụ 4: Hợp tác &amp; Zapier →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>✦ Bùi Minh Phương · Digital Portfolio</h3>
+          <p>MSSV: <span class="mono">26052213</span> · Ngành Tài chính – Ngân hàng · Trường Đại học Kinh tế – ĐHQGHN (UEB)</p>
+          <p>Email liên hệ: <a class="mono" href="mailto:mphuongz1303@gmail.com">mphuongz1303@gmail.com</a></p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Trang chủ</a>
+          <a href="index.html#ve-minh">Về mình</a>
+          <a href="index.html#du-an">6 Dự án</a>
+          <a href="tongket.html">Tổng kết</a>
+        </div>
+      </div>
+
+      <div class="ai-disclosure">
+        <strong>Khai báo minh bạch sử dụng AI:</strong> Toàn bộ nội dung học thuật, số liệu thực chứng, ảnh chụp minh chứng thực tế và cảm nhận phản chiếu trong Portfolio này đều do sinh viên <strong>Bùi Minh Phương</strong> trực tiếp thực hiện, kiểm chứng và chịu trách nhiệm 100%. Công cụ AI hỗ trợ lập trình giao diện được sử dụng minh bạch ở khâu thiết kế bố cục HTML/CSS/JS tĩnh và tối ưu hiển thị đa thiết bị cho website này.
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Bùi Minh Phương · Học phần Nhập môn Công nghệ số &amp; Ứng dụng Trí tuệ nhân tạo</span>
+        <button type="button" class="btn btn-secondary btn-sm" data-scroll-top>Lên đầu trang ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
