@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="18" fill="#b82046"/>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="none" stroke="#ffd4df" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="32" y="41" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="26" fill="#fffaf0">MP</text>
+</svg>
