@@ -424,7 +424,7 @@ main {
    ========================================================================== */
 
 .intro-section {
-  padding: 36px 0 12px;
+  padding: 44px 0 12px;
 }
 
 .intro-window {
@@ -443,7 +443,7 @@ main {
 
 .banner-peach-branch {
   position: absolute;
-  top: -30px;
+  top: -38px;
   left: -34px;
   width: 470px;
   max-width: 46%;
@@ -483,6 +483,14 @@ main {
 .wd1 { background: #f47295; }
 .wd2 { background: #f9a8bd; }
 .wd3 { background: #ffd4df; }
+
+@media (min-width: 561px) {
+  .intro-window .win-dots {
+    position: relative;
+    z-index: 7;
+    margin-left: 46px;
+  }
+}
 
 .win-addr {
   font-family: 'JetBrains Mono', monospace;
